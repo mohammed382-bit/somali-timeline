@@ -2201,6 +2201,536 @@ const events = [
   {
     id: 6,
     part: 2,
+    years: { en: "1st – 17th century CE", so: "Qarnigii 1aad – 17aad NCKD" },
+    title: { en: "The History of Mogadishu", so: "Taariikhda Muqdisho" },
+    summary: {
+      en: "Xamar, Mogadishu and Benadir; the waves of migrants; the 39 clans and the Arba'a Rukun; the Fakhr al-Din sultanate, Ibn Battuta's visit in 1331, and the Muzaffar.",
+      so: "Xamar, Muqdisho iyo Banaadir; mawjadihii muhaajiriinta; 39-ka beelood iyo Arbaca Rukun; Saldanaddii Fakhruddiin, booqashadii Ibnu Batuuta 1331, iyo reer Muzaffar."
+    },
+    details: {
+      en: "Xamar is older than Mogadishu; when it fell into ruin, Mogadishu grew up on its site in the Middle Ages, and Benadir, from the Persian bandar (port), was the name for Mogadishu, Brava, Merca and later Warsheikh together. The Periplus's port of Serapion may have stood here in the 1st century. Migrants came in waves: Zaydis from Kufa (740), people of al-Ahsa and Shirazis (10th century), though the same stories are told of Kilwa and other East African towns. According to Qissat al-Muqdisho, 39 clans ruled the city with a council of four, the Arba'a Rukun (about 900–1250), until Abu Bakr ibn Fakhr al-Din became sultan in the 13th century. Under his dynasty Mogadishu reached its height: the Friday mosque's minaret (636 AH / 1238), the Fakhr al-Din mosque (1269), coins naming at least 26 sultans, Ibn Battuta's visit in 1331, and envoys to Ming China. The Muzaffar family ruled from about 1500, alongside the Ajuran inland, until the 17th century.",
+      so: "Xamar ayaa ka da' weyn Muqdisho; markii ay burburtay, Muqdisho ayaa qarniyadii dhexe booskeedii ka aasaasmatay, Banaadirna, oo ka timid ereyga Faarisiga ah ee bandar (deked), waxaa la isku odhan jirey Muqdisho, Baraawe, Marka iyo markii danbe Warsheekh. Dekeddii Serapion ee Periplus waxaa laga yaabaa in ay halkan ku tiil qarnigii 1aad. Muhaajiriin ayaa mawjado ku yimid: Saydiyiinta Kuufa (740), reer Axsaa iyo Shiiraaziyiinta (qarnigii 10aad), inkastoo sheekooyinkaas oo kale laga sheego Kilwa iyo magaalooyin kale oo Bariga Afrika ah. Sida ay Qissat al-Muqdisho sheegayso, 39 beelood ayaa magaalada ku maamulayay gole afar madax ka kooban, Arbaca Rukun (qiyaastii 900–1250), illaa Abuu Bakar bin Fakhruddiin laga dhigay suldaan qarnigii 13aad. Boqortooyadiisii waqtigeeda Muqdisho waxay gaartay heerkeedii ugu sarreeyay: minaaradda Masjid Jaamaca (636 H. / 1238), masjidka Fakhruddiin (1269), lacag lagu xusay ugu yaraan 26 suldaan, booqashadii Ibnu Batuuta 1331, iyo ergooyin loo diray Shiinihii Ming. Reer Muzaffar ayaa ka talinayay qiyaastii 1500 illaa qarnigii 17aad, iyagoo Ajuuraanna gudaha xukumaysay."
+    },
+    // The FULL script of the episode ("Xalqadda 6aad"): Somali word for word, with an English translation.
+    article: [
+      {
+        "heading": {
+          "en": "Mogadishu",
+          "so": "Muqdisho"
+        },
+        "en": [
+          "It is a city that the Andalusian geographer Ibn Sa'id al-Maghribi described in the 13th century as:",
+          "«مدينة الإسلام المشهورة في ذلك الصقع، والمترددة الذكر على ألسنة المسافرين»",
+          "And it is the same city of which the Moroccan traveller Ibn Battuta wrote, when he landed there:",
+          "«وهي مدينة متناهية في الكِبَر … وأهلها تجّار أقوياء»",
+          "And at the end of the 15th century, Vasco da Gama and his fleet, stopping off its coast, described it:",
+          "\"We found ourselves off a large town, with houses of several stories, big palaces in its centre, and four towers around it. This town faced the sea, belonged to the Moors, and was called Magadoxo.\"",
+          "This city, described in these terms by Arabs and non-Arabs alike, is none other than Mogadishu, the jewel of the Indian Ocean.",
+          "So, when were the foundations of Mogadishu laid? And who founded it?",
+          "What are Xamar, Mogadishu and Benadir, and how do they differ?",
+          "And what do we know of the governments that followed one another there?",
+          "The answers to these questions, and many others, you will find in this session."
+        ],
+        "so": [
+          "Waa magaalo uu juqraafiyahankii reer Andalus, Ibnu Saciid al-Maghribi, qarnigii 13aad ku tilmaamay:",
+          "«مدينة الإسلام المشهورة في ذلك الصقع، والمترددة الذكر على ألسنة المسافرين»",
+          "Waana isla magaalada uu dalmareenkii reer Marooko ee Ibnu-Batuuta markii uu kusoo degay ka qoray:",
+          "«وهي مدينة متناهية في الكِبَر … وأهلها تجّار أقوياء»",
+          "Dhammaadkii qarnigii 15aadna waxaa inta xeebaheeda isa soo taagay sawir ka bixiyay Vasco da Gama iyo kolonyadiisii:",
+          "\"We found ourselves off a large town, with houses of several stories, big palaces in its centre, and four towers around it. This town faced the sea, belonged to the Moors, and was called Magadoxo.\"",
+          "Magaaladan carab iyo cajamba tilmaamahaas ka bixiyeen, mid kale maahane waa Muqdisho iyo jawharadda badweynta hindiya.",
+          "Haddaba, Muqdisho goormaa dhidibbada loo taagay? Yaase aasaasay?",
+          "Xamar, Muqdisho iyo Banaadir maxay kala yihiin?",
+          "Talisyadii soo maray ee iskaga danbeeyayse maxaan khabar ka haynaa?",
+          "Weydiimahan iyo qaar kaloo badan, jawaabahooda fadhigan ayaad uga bogan doontaa."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Introduction",
+          "so": "Hordhac"
+        },
+        "en": [
+          "Peace be upon you, and the mercy of God and His blessings.",
+          "Welcome back, and good to be together again.",
+          "In our previous session we answered, calmly and in detail, when and how Islam reached our land.",
+          "After that answer, that is, after the dawn of Islam and the history it left in our land, the towns, the governments and the records left about our region grew and spread.",
+          "From now on, the all-at-once summary in which we told of Somalia will not continue: each session we will examine one place and one government, and so the history will run side by side, along parallel lines.",
+          "When the Somali land is discussed, and the coastal towns of the Horn of Africa in general, there is no city of broader foundations or more worthy of history than Mogadishu: the books of history and the memory of its people alike keep alive the name of this city, and the role it played in the history of the world and of the Horn of Africa.",
+          "In this session we will tell, and learn in detail, the history of Mogadishu and its early ages, tying together all the information we touched on in earlier sessions, up to the 17th century.",
+          "My name is Mohamed Abdulkadir Mohamed.",
+          "This is \"Miyir\", the platform for raising awareness and nurturing understanding.",
+          "Come closer."
+        ],
+        "so": [
+          "سلام الله عليكم ورحمته وبركاته",
+          "Mar kale iyo isku soo laabasho wanaagsan.",
+          "Waxa uu fadhigii hore inoo joogay oo aan si deggan oo tafatiran uga soo jawaabnay goorta iyo sida Islaamku kusoo gaaray geyigeenna.",
+          "Jawaabtaas keddib, waa waaberigii Islaamka iyo taariikhda uu geyigeenna ku reebaye, waxaa cammirmay oo faafay magaalooyinka, maamullada iyo xogaha degelkeenna laga reebay.",
+          "Hadda iyo wixii ka danbeeyana, isku-qaadkii iyo jumladii aan uga warramaynay Soomaaliya sii socon maysee, ee fadhiba degel iyo maamul ayaan ku faaqidaynaa, sidaas awgeedna taariikhdu waxa ayna noqonaysaa is barbar socod iyo isku dhinac wad.",
+          "Mar haddii geyiga Soomaaliya laga hadlayo, iyo guud ahaanba magaala-xeebeedyada geeska Afrika, magaalo ka sal-ballaaran kana taariikh mudani kuma jirto Muqdisho, oo dhiganayaasha taariikhda iyo xusuusta dadkeedaba waxaa afka ka haya magac-dhabidda iyo soo hadal-qaadka magaaladan iyo doorkii ay taariikhda adduunka iyo midka geeska Afrikaba ay ku lahayd.",
+          "Fadhigaan waxaan uga warrami doonnaa, si faahfaahsanna uga bogan doonnaa taariikhda Muqdisho iyo waayeheedii hore, annagoo isku soo xirayna dhammaan xogihii aan fadhiyadii hore kasoo taabannay, illaa laga soo gaaro qarnigii 17aad.",
+          "Magacaygu waa Maxamed Cabdulqaadir Maxamed.",
+          "Halkani waa madasha \"Miyir\" ee kobcinta wacyiga iyo ababinta garaadka.",
+          "Horey usoo dhawaada."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Xamar, Mogadishu and Benadir",
+          "so": "Xamar, Muqdisho iyo Banaadir"
+        },
+        "en": [
+          "Before we go into anything else or open other pages, let us make clear and set apart what Xamar, Mogadishu and Benadir are: three names that always go together or are used in the same way, and that today all refer to one city.",
+          "It is agreed by all that the name Xamar is older than, and came before, Mogadishu; but its origin and history are found only in the age-old traditions particular to the people of Xamar.",
+          "Oral tradition says that the site of Mogadishu was preceded by a town called Xamar, made up of two quarters: Xamar Weyne and Shangaani.",
+          "The name Xamar-Jajab, known today as one of the districts of Mogadishu, shows that there was a town carrying the name Xamar that fell into ruin, and its last remains were levelled in the time of Italian colonialism to build an airfield there, now known as Afisyooni (Aviazione).",
+          "Various traditions are told about the origin and meaning of Xamar; among them it is said that a Yemeni Arab called Kuraad ibn As'ad al-Himyari founded Xamar in the year 255 BCE.",
+          "Sharif Aydarus also recorded an oral tradition told by the people of Xamar: that eight centuries before Islam, Xamar was ruled by a sultan called As'ad al-Himyari.",
+          "These two accounts suggest that the word Xamar is Himyar with its vowels changed.",
+          "Another explanation holds that when the Arabs of the south of the Arabian Peninsula reached the land of Mogadishu, they came with short reddish camels, known in the Arabian Peninsula as \"حُمُر\" (humur), and from this came the word Xamar.",
+          "Leaving Xamar there, let us come to Mogadishu and what it means, a name mentioned by all the historical sources written in many languages.",
+          "The medieval Arabic sources recorded close variants of it: «مَقْدَشُو», «مَقدِشُوه», \"مَقدِشُو\".",
+          "The Chinese wrote it Mu-gu-du-shu, the Portuguese Magadoxo, and Italian maps have Maxadisso.",
+          "None of these sources gave any explanation or origin when they mentioned it; but there is a well-known explanation, often repeated, that the word Mogadishu is made up of two words combined, Arabic and Persian: \"Maq'ad Shah\", meaning \"the seat of the king\".",
+          "Whether that explanation is right or not, from the way the name Mogadishu is recorded in the historical sources we can draw that it entered history in the Middle Ages, especially from the end of the first millennium CE onwards, since before that we have no mention of it.",
+          "After Xamar and Mogadishu, where did Benadir come to us from?",
+          "The word Benadir is the plural of \"Bandar\", meaning \"a town with a port\"; it comes from Persian, and Arabic borrowed it.",
+          "The word Bandar is joined to the names of various towns, among them \"Bandar Qasim\", as the town of Bosaso was known, and \"Bandar Bayla\", a town in the same Bari region; there is also \"Bandar Abbas\", a town in Iran.",
+          "The earliest use we have found of Benadir as a name for the Somali coast is in the 16th century: the Arab sailors and geographers called the northern coasts of Somalia \"Barr al-'Ajam\", while they named the southern coast \"Benadir\", meaning the coastal towns together: Mogadishu, Brava and Merca, later joined by Warsheikh.",
+          "So, to gather the account for you: Xamar was the ancient town that came before the written records, but because it fell into ruin it was moved a little away, and then in the Middle Ages Mogadishu was founded there, and its name became the one that entered the record of history; while Benadir is not limited to Mogadishu, but was the name given together to the four best-known coastal towns of southern Somalia at that time: Mogadishu, Brava, Merca and Warsheikh."
+        ],
+        "so": [
+          "Inta aannan wax kale gelin, bogag kalena soo kala furin, aan bayaaminno oo kala xadayno waxa ay kala yihiin: Xamar, Muqdisho iyo Banaadir, saddexdaan magac oo marwalba isla socda ama isku si loo adeegsado, maantadan aynu joognana hal magaalo lagu wada magacaabo.",
+          "Magaca Xamar ayaa la isla wada qirsan yahay in uu ka fil weyn yahay kana horreeyay Muqdisho, balse asalkiisa iyo taariikhdiisa ayaa waxaa uun laga helaa dhaqanka soo jireenka ah ee reer xamarka u gaarka ah.",
+          "Hidde-afeedku waxa uu sheegayaa in barta Muqdisho ay ku taallo ay kaga horreysay magaalo Xamar la odhan jirey, taasoo ka koobnayd laba xaafadood oo kala ah: Xamar weyne iyo Shangaani.",
+          "Magaca Xamar-Jajab, oo maanta loo yaqaan degmo ka tirsan degmooyinka Muqdisho, ayaa muujinaya in ay jirtay magaalo magaca Xamar wadatay oo burburtay, haraaggeedii ugu danbeeyayna waxaa dhulka lagu daray xilligii gumeysigii Talyaaniga si halkaas looga sameeyo gegid-diyaaradeed oo haatan loo yaqaan Afisyooni (Aviazione).",
+          "Sheeko-dhaqameedyo kala duwan ayaa lasoo weriyaa kuwaasoo tilmaamaya asalka iyo macnaha Xamar, waxaana kamid ah oo la sheegaa in nin carabta yamaneed ahaa oo la odhan jirey Kuraad Bin Ascad Al-Ximyari uu aasaasay Xamar sannadkii 255 Miilaadiga kahor.",
+          "Shariif Caydaruusna waxa uu soo guuriyay sheeko hidda-afeed reer Xamarku sheegaan, taasoo ah in Xamar, siddeed qarni Islaamka ka hor, uu ka talin jiray suldaan la oran jiray Ascad al-Ximyari.",
+          "Labadaas khabar waxa ay tilmaamayaan in ereyga Xamar uu yahay Ximyar oo shaqal qayyirmay.",
+          "Fasir kalena waxa uu leeyahay, markii carabtii koonfurta Jasiiradda Carabta ay soo gaareen carriga muqdisho, waxa ay ugu yimaadeen geel gad-gaduudan oo gaagaaban, kaasoo jasiiradda carabta looga yaqaannay “حُمُر”, halkaasina uu ka yimid ereyga Xamar.",
+          "Haddaan Xamar intaas uga harno, aan u nimaadno Muqdisho iyo waxa loola jeedo, oo sheegitaankiisuna afka-ka-hayo dhammaan ilaha taariikheed ee afafka kala duwan ku qoran.",
+          "Ilaha carabta ee qarniyadii dhexe ayaa kusoo guurisay qaabab isku dhaw oo kala ah: «مَقْدَشُو», «مَقدِشُوه», \"مَقدِشُو\".",
+          "Shiinuhu waxay u qoreen Mu-gu-du-shu, Burtuqiisku Magadoxo, khariiradaha Talyaanigana waxaa ku qoran Maxadisso.",
+          "Dhammaan ilahan ayaan wax fasir ah iyo meel uu ka yimid ka bixin markii ay sheegayeen, waxaase jira fasir caan ah oo inta badan la sheego kaasoo ah in ereyga Muqdisho uu iska saaran yahay laba erey oo isku dhafan oo carabi iyo faarisi ah, waa “Maqcad Shaah”, oo macnihiisu yahay “Xarunta boqorka”.",
+          "Fasirkaas sax noqoyaa ama yuusan noqone, waxaan soo guurinta magaca Muqdisho ee ilaha taariikhda kala bixi karnaa in uu taariikhda galay qarniyadii dhexe, gaar ahaan wixii kasoo bilawda dhammaadkii kunkii koowaad ee miilaadiyada, maadaama kahor aannan wax xusid ah u haynin.",
+          "Xamar iyo Muqdisho keddib, Banaadirna xagee bay naga soo gashay?",
+          "Ereyga Banaadir waa wadarta “Bandar”, oo macnihiisu yahay “magaalo deked leh”, asalkiisuna uu ka yimid af faarisiga oo carabiguna uu kasoo ergaday.",
+          "Ereyga Bandar ayaa magaalooyin kala duwan ugu lammaan yahay magacyadooda, waxaana kamid ah “Bandar Qaasim” oo magaalada Bosaso loo yaqaannay, iyo “Bandar Bayla” oo ah magaalo ka tirsan isla gobolka Bari, waxaa iyana jirta “Bandar Cabbaas” oo ah magaalo ku taal Iiraan.",
+          "Adeegsigii ugu horreeyay ee aan helnay ee Banaadir loogu yeero xeebta Soomaaliyeed waa qarnigii 16aad, oo badmaaxiinta iyo juquraafiyiinta carabtu waxay xeebaha waqooyi ee Soomaaliya ugu yeeri jireen \"Barr al-Cajam\", halka xeebta koonfureedna ay u bixiyeen “Banaadir” oo ahayd isu-geynta magaalo-xeebeedyada: Muqdisho, Baraawe iyo Marka, mar danbana ay Warsheekh kusoo biirtay.",
+          "Haddaba, aan warka kuusoo uruuriyee, Xamar waxa ay ahayd magaaladii qadiimiga ahayd, ee ka horreysay xogta dhiganayaasha, balse burbur ku yimid aawadeed, xoogaa laga durkay, keddibna qarniyadii dhexe ay halkaas Muqdisho ka aasaasmatay, magaceeduna noqday kii galay diiwaanka taariikhda, halka Banaadir aysan Muqdisho ku koobnayne, ee la isku odhan jirey afartii magaalo-xeebeed ee Koonfurta Soomaaliya markaas ugu magaca dheereed, waa: Muqdisho, Baraawe, Marka iyo Warsheekh."
+        ]
+      },
+      {
+        "heading": {
+          "en": "The coastal towns of East Africa",
+          "so": "Magaala-xeebeeyada Bariga Afrika"
+        },
+        "en": [
+          "Besides the matter of the city's names and titles, there is another point, also about naming, that I want to make clear before we roll up our sleeves to talk about the city's history.",
+          "When the history of Mogadishu is discussed, most of the confusion and haze comes from the fact that a good number of historians attribute the information they give to \"the coast of East Africa\".",
+          "Mogadishu was one of a chain of ports and coastal towns stretching along the coast of East Africa, and facing it, on the other side of the Indian Ocean, lies another chain of coastal towns.",
+          "The Somali coastal towns are no problem in themselves; the trouble comes when a historian attributes a historical event to the coast of East Africa, while to the south of Mogadishu there are coastal towns with a closely related history, the best known being Lamu, Malindi, Mombasa, Kilwa and Sofala, as well as Madagascar, which is an island.",
+          "These coastal towns, divided between Somalia, Kenya, Tanzania and Mozambique, shared, or even overlapped in, their history during the Middle Ages, which causes much confusion.",
+          "I point this out because many events that belong to the history of those other coastal towns are sometimes attributed to Mogadishu and the Somali coasts, and the reverse happens too; as far as our strength allows, we will try to guard against that."
+        ],
+        "so": [
+          "Qodobka Magacyada iyo naanaysaha magaaladan ka sokow, waxaa jira qodob kale oo isla magac-bixinta ku saabsan oo aan rabo in aan sii bayaamiyo intii aannan taariikh ka hadalka magaalada u suxul-duuban.",
+          "Marka laga hadlayo taariikhda Muqdisho, isku-dhexyaaca ama hummaagga ugu badani waxa uu ka yimaadaa, ayada oo in fiican oo kamid ah taariikhyahannadu ay xogaha ay sheegayaan ay u tiiriyaan “Xeebta Bariga Afrika”.",
+          "Muqdisho ayaa waxa ay kamid ahayd silsilad dekedo iyo magaalo-xeebeedyo ah oo ku teedsan xeebta bariga Afrika, waxaana kasoo horjeeda oo dhanka kale ee badweynta Hindiya saaran ayaguna silsilad kale oo magaalo-xeebeedyo ah.",
+          "Magaalo-xeebeedyada Soomaalida mushkiladba malehe, ee waxa ay dhibtu ka timaaddaa marka dhacdo taariikheed taariikhyahanku uu iskaga nisbeeyo xeebta bariga afrika, ayada oo Muqdisho ay ka koonfureeyaan magaalo-xeebeedyo ay isku taariikh dhaw yihiin, waxaana ugu caansan: Lamu, Malindi, Mombasa, Kilwa iyo Sofala, iyo weliba Madagascar oo ayadu Jasiirad ah.",
+          "Magaalo-xeebeedyadan oo u kala qaybsan: Soomaaliya, Kenya, Tanzania iyo Mozambiqu, ayaa qarniyadii dhexe ee taariikhda waxa ay wadaageen amaba isa soo gala taariikhdooda, taasoo hummaag badan dhalisa.",
+          "Waxa aan middaan u baraarujinayaa maadaama dhacdooyin badan oo magaalo-xeebeedyadaas kale taariikh u ah mararka qaar loo nisbeeyo Muqdisho iyo xeebaha Soomaaliya, taas caksigeedana ay dhacdo, intii ay tabar nala gaadhana in aan middaas iska ilaalinno ayaan ku dadaalaynaa."
+        ]
+      },
+      {
+        "heading": {
+          "en": "The Periplus, archaeology and the waves of migrants",
+          "so": "Periplus, degel-baaris iyo mawjadihii muhaajiriinta"
+        },
+        "en": [
+          "With that long introduction and warning behind me, let us unfold the history of Mogadishu.",
+          "In telling the history of Mogadishu, we will run three ways of telling history side by side:",
+          "• First, the oral tradition and the history that the local people tell and hand down to each other.",
+          "• Second, the historical traces found by archaeology in the city.",
+          "• Third, the written information recorded by the world's historians who came to Mogadishu, or whom news of it reached.",
+          "In our second session, \"Somalia and the Ancient Civilizations\", we read the account of the book \"The Periplus of the Erythraean Sea\", written by a Greek sailor in the middle of the first century CE.",
+          "When this sailor turned along the coast of the Indian Ocean and came down below Xaafuun, and they had crossed the sea for a dozen or so days, they reached a port town they named \"Serapion\", and most historians agree that this Serapion is Xamar, or Mogadishu.",
+          "The same sailor said that the coast of Azania, that is, everything south of Xaafuun, as far as Rhapta in Tanzania, was ruled by the Himyarite kings of Ma'afir.",
+          "This is what we mentioned of the information recorded by Sharif Aydarus, and of the oral tradition of the people of Xamar, which says that Himyar ruled Xamar in those times.",
+          "If Serapion stood where Mogadishu stands today, and that information is correct, we can pick up the history of Xamar and Mogadishu there, in that distant time.",
+          "After the information of the Periplus, we meet a historical break and a gap in the history of Mogadishu: the next information and the archaeological traces we can find fall, in date, at the end of the first millennium CE, nearly a thousand years in which its history is mentioned nowhere.",
+          "If we begin with the archaeological traces that bear on the city's history: in our previous session we mentioned that from Mogadishu came the information of two graves in which two women are buried, dated to the beginning and the middle of the 8th century.",
+          "We also saw that in his survey of 1986, Dr. Ahmed Dualeh Jama found that the date of the Shangaani mosque can be estimated at the 11th century.",
+          "Cerulli, who researched and recorded all the Arabic writings found in Mogadishu, recorded the date of the grave of Abu 'Abdallah ibn Raya al-Naysaburi al-Khurasani, which was the beginning of the 13th century.",
+          "From this information we can conclude that the city existed, and indeed that Muslims lived in it, in the 8th century CE, that is, the beginning of the 2nd century of the Hijra; that is, if the information of the two graves is correct.",
+          "History records that the coasts of East Africa, especially the Benadir coasts and Mogadishu, were reached at successive times by waves of Muslim refugees who came from the Arabian Peninsula and from Persia.",
+          "In the year 122 of the Hijra, which corresponds to 740 CE, Zayd ibn 'Ali ibn al-Husayn ibn 'Ali ibn Abi Talib led an uprising in the city of Kufa against the Umayyad caliph Hisham ibn 'Abd al-Malik; it failed, and he was hanged.",
+          "Some of his followers fled Iraq and headed for the coast of East Africa, landing on the Benadir coasts, where they ruled for nearly two centuries.",
+          "In the year 975 CE, that is, 364 of the Hijra, three ships set out from the district of al-Ahsa on the coast of the Persian Gulf, in the east of today's Saudi Arabia, led by seven brothers, and they reached the Benadir coasts; many writers hold that this wave was the group that laid the foundations of the towns of Mogadishu and Brava.",
+          "The third wave of people who crossed from the other side of the Indian Ocean and reached the Benadir coasts was a group of Persians displaced from the region of Shiraz, in today's Iran, in the 10th century CE.",
+          "These three successive waves are said to have reached the Benadir coasts; but the same events are also attributed to the other coastal towns of East Africa.",
+          "The story of the seven brothers of al-Ahsa and the story of the Shirazis are both found in the history of the coastal town of Kilwa in Tanzania.",
+          "While some scholars place the landing of the Zaydis at the coastal town of Shungwaya, on the border of Somalia and Kenya.",
+          "Dr. Ali Abdirahman Hersi, the scholar who researched most thoroughly the traces of the Arabs in Somalia, accepts that the Zaydis reached the Benadir coasts, but holds that there is no confirmation that the seven brothers of al-Ahsa built Mogadishu and Brava.",
+          "As I told you before, the confusion comes from the fact that the coastal towns of East Africa, in a chain down to Mozambique, have closely related histories, and they are often mixed up: it is even said that in the time of al-Hajjaj ibn Yusuf, in the 1st century of the Hijra, that is, 695 CE, many people fled Oman led by two princes of the Julanda family, and landed on the Zanj coast.",
+          "The Zanj coast, which the Arabs knew as the Benadir coasts and everything further south, brought confusion: some took it that they landed in Benadir, others say they landed on the Kenyan coasts of Lamu and Mombasa, while a third group counts it in the history of Kilwa in Tanzania.",
+          "An oral tradition that Cerulli wrote down from the people of Mogadishu in the 1920s also says that the first people to settle Xamar were a people called the \"Siraashi\", who were light-skinned, and who after a time were wiped out by a drought.",
+          "Without calling these histories right or wrong, and recording them as the scholars of history have reported them, let us move on to the city's governments and administrations."
+        ],
+        "so": [
+          "Intaas hordhac dheer iyo baraarujin haddaan uga soo gudbo, aan furfuranno taariikhda Muqdisho.",
+          "Marka taariikhda Muqdisho aan ka warramaynana waxa aan isku barbar wadaynaa saddex hab oo tabin-taariikheed ah:",
+          "• Waa marka koowaade waa hidde-afeedka iyo taariikhda ay kala weriyaan oo iska dhaxlaan dadka deegaanka.",
+          "• Waa midda xigtee waa raadadka taariikheed ee laga helay degel-baarista magaalada.",
+          "• Waa midda saddexaade waa xogta qoran ee ay diiwaangeliyeen taariikhyahannadii dunida ee Muqdisho yimid amaba warkeedu gaaray.",
+          "Waxa aan fadhigeennii labaad ee “Soomaaliya iyo Xadaaradihii Hore” kusoo akhrinnay warbixintii dhiganihii \"The Periplus o the Erythraean Sea\", kaasoo uu qoray badmaax giriig ah bartamihii qarnigii koowaad ee miilaadiga.",
+          "Badmaaxan markii uu lasoo wareegtay xeebta badweynta Hindiya oo Xaafuun hoos uga soo dhaadhacay, dhawr iyo toban maalmoodna ay badda kusii gooshayeen, waxa ay soo gaareen magaalo-furdo ay ku magacaabeen “Serapion”, taariikhyahannada badankoodna ay isla qaateen in Serapion-taas ay Xamar ama Muqdisho tahay.",
+          "Isla badmaaxaasi waxa uu sheegay, in xeebta Azania, waa wixii Xaafuun ka koonfureeyee, illaa Rhapta oo Tanzania ka tirsan, ay ka talin jireen boqorradii Ximyar ee Macaafir.",
+          "Waana innagii soo xusnay xogtii Shariif Caydaruus soo guuriyay iyo middii hidde-afeedka reer Xamar ee sheegaysay in Ximyar ay ka talin jireen Xamar waayadaas.",
+          "Haddii Serapion ay Muqdisho booskeeda ku taallo maanta, oo ay xogtaasi qumman tahay, halkaas iyo waagaas fog ayaan ka daba qaban karnaa taariikhda Xamar iyo Muqdisho.",
+          "Markii xogta Periplus laga soo gudbo, waxaan la kulmaynaa kala go’ taariikheed iyo gaab soo galaya taariikhda Muqdisho, oo xogta xigta iyo raadka degel-baariseed ee aan heli karno taariikh ahaan waxa ay ku beegan yihiin dhammaadkii kunkii koowaad ee miilaadiyada, waana kun sano wax ku dhaw oo taariikhdeeda aan meelna lagu sheegin.",
+          "Haddaan ku hormarno raadadka degel-baariseed taariikhda magaalada ay xuseen, fadhigeennii hore waxa aan soo xusnay in Muqdisho laga soo guuriyay xogta laba qabri oo laba dumar ahi ku aasan yihiin laguna taariikheeyay bilawgii iyo bartamihii qarnigii 8aad.",
+          "Waxaan kaloo soo aragnay in sahankii uu sameeyay Dr. Axmed Ducaale Jaamac ee 1986 uu ku helay in taariikhda masjidka Shangaani lagu qiyaasi karo qarnigii 11aad.",
+          "Cerulli oo baaray diiwaangeliyayna dhammaan xogaha carabiga ku qoran ee laga helay Muqdisho, waxa uu soo guuriyay taariikhda qabriga Abuu Cabdillaahi bin Raya al-Naysaabuuri al-Khuraasaani, oo ahayd bilawgii qarnigii 13aad.",
+          "Xogahaan waxa aan ka daliilsan karnaa in magaaladu jirtay, weliba dad muslim ah ku dhaqnaayeen, qarnigii 8aad ee miilaadiyada, waa bilawgii qarnigii 2aad ee Hijriyada, waa haddii xogta labada qabri sax tahaye.",
+          "Taariikhdu waxa ay xustaa in xeebaha Bariga Afrika, gaar ahaan xeebaha banaadir iyo Muqdisho ay soo gaareen xilliyo kala danbeeyay mawjado qaxooti muslimiin ah oo ka kala yimid jasiiradda carabta iyo faaris.",
+          "Sannadkii 122 Hijriyada, oo ku beegan 740-kii Miilaadiga, Zayd bin Cali bin al-Xusayn Bin Cali Bin Abii Daalib, ayaa kacdoon uu ka sameeyay magaalada Kuufa, kaasoo ka dhan ahaa khaliifkii Umawiyiinta ee Hishaam Bin Cabdil Malik, ku fashilmay, asagiina la daldalay.",
+          "Dadkii taabacsanaa qaar kamid ah ayaa ka qaxay Ciraaq oo afka soo saaray xeebta Bariga Afrika, ayaga oo soo caga dhigtay xeebaha Banaadir, halkaasna ay ka talinayeen muddo laba qarni ku dhaw.",
+          "Sannaddii 975 miilaadiyada, waa 364 Hijriyadee, ayaa degmada Al-Axsaa oo ku taal xeebta Khaliijka Faaris, waa bariga dalka Sacuudiga maantee, waxaa kasoo ambabaxay saddex doomood oo ay hoggaaminayeen toddobo walaalo ah, ayna soo gaareen xeebaha Banaadir, waxa ayna qorayaal badani qabaan in ay mawjaddani ahayd qoladii dhidibbada u aastay magaalooyinka Muqdisho iyo Baraawe.",
+          "Mawjadda saddexaad ee dadkii kasoo tallaabay daanta kale ee Badweynta Hindiya soona gaaray xeebaha Banaadir waxa ay ahaayeen koox faarisiyiin ah oo kasoo barakacday deegaanka Shiiraaz ee Iiraanta maanta, qarnigii 10aad ee miilaadiga.",
+          "Saddexdan mawjad ee is xigay ayaa waxaa loo nisbeeyaa in ay soo gaareen xeebaha Banaadir, waxaa kaloose jira in isla dhacdooyinkan loo tiiriyo magaalo-xeebedyada kale ee bariga Afrika.",
+          "Sheekada toddobada walaalaha ee reer Axsaa iyo sheekada Shiiraaziyiinta labaduba waxay ku jiraan Taariikhda magaala-xeebeedda Kilwa ee Tanzania.",
+          "Halka meesha ay Saydiyiintu kusoo degeenna aqoonyahannadda qaar ka dhigaan magaala-xeebeedda Shungwaya ee dhacda xadka Soomaaliya iyo Kenya.",
+          "Dr. Cali Cabdiraxmaan Xirsi oo ah aqoonyahanka sida lixaadka leh u baaray raadka carabta ee Soomaaliya ayaa waxa uu oggolaanayaa in Saydiyiintu ay soo gaareen xeebaha Banaadir, balse in toddobadii walaalaha ee reer Axsaa ay dhiseen Muqdisho iyo Baraawe aan wax xaqiijin ah loo hayn.",
+          "Waa anigii horey kuugu soo sheegoo, hummaaggu waxa uu ka imaanayaa in magaala-xeebeedyada bariga Afrika ee illaa Mozambiqu taxan ay isku taariikh dhaw yihiin, marar badanna isku dhex yaac ka yimaado, xattaa waxaa la sheegaa in xilligii Xajjaaj Bin Yuusuf ee qarnigii 1aad ee Hijriyada, waa 695-tii miilaadigee, ay Cummaan kasoo qexeen dad fara badan oo laba nin oo amiirro ah oo reer Julandi ah ay hoggaaminayeen, ayna soo degeen xeebaha Zanji.",
+          "Xeebta Zanji oo carabtu ay u taqaannay xeebaha Banaadir iyo wixii kasii koonfureeya, ayaa hummaag keentay, oo qolo u qaadatay in ay Banaadir soo degeen, qolooyin kalena ay sheegaan in ay degeen xeebaha Kenya ee Lamu iyo Mombasa, halka qolo saddexaadna ay taariikhda Kilwa ee Tanzania ku xisaabiyaan.",
+          "Hidde-afeed uu Cerulli reer Muqdisho ka qoray 1920-meeyadii ayaa isna sheegaya in dadkii ugu horreeyay ee Xamar degay ay ahaayeen dad la yiraahdo \"Siraashi\", oo midab cadna lahaa, muddo keddibna ay abaari baabi’isay.",
+          "Annaga oo aannan taariikhahan sax iyo khalad toonna odhanayn, una soo guurinayna sida ay usoo weriyeen aqoonyahannadda taariikhdu, aan u gudubno maamulladii iyo talisyadii magaalada."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Qissat al-Muqdisho: the 39 clans and the Arba'a Rukun",
+          "so": "Qissat al-Muqdisho: 39-ka beelood iyo Arbaca Rukun"
+        },
+        "en": [
+          "In 1926 Enrico Cerulli published an Arabic manuscript held by the people of Mogadishu, titled \"Qissat al-Muqdisho\" (The Story of Mogadishu), written by a jurist of Mogadishu at the end of the 17th century or the beginning of the 18th.",
+          "The manuscript says that Arab tribes reached Mogadishu, 39 clans in all.",
+          "The manuscript begins like this: «اعلم أن أهل المقدشي كانوا أربعين إلا واحد قبائل: منهم اثنا عشر من المقرّى، واثنا عشر من الجُدعتي وستة من العَقبي وثلاثه من العفيفي وستة من الإسماعيلي»",
+          "\"Know that the people of Mogadishu were forty tribes less one:",
+          "• 12 clans of Maqarri, of Qahtan, now all known as reer Faqi.",
+          "• 12 clans of Jid'ati, now all known as Shaanshiye.",
+          "• 6 clans of 'Aqabi, now all known as reer Sheekh.",
+          "• 3 clans of 'Afifi, now all known as Gudmane.",
+          "• 6 clans of Isma'ili, whose descendants today are not known.\"",
+          "These 39 tribes ruled the city of Mogadishu for a period of 350 years, that is, between 900 and 1250 CE: they had a council of 39 people representing the 39 clans, and a higher council or senate of four clan heads known as the \"Arba'a Rukun\" (the Four Pillars), and they had no sultan or single king whom they all followed.",
+          "Yaqut al-Hamawi, describing the city of Mogadishu in the 7th century of the Hijra, that is, the 13th century CE, said: «وهي مدينة على ساحل البحر … ولا ملك لهم إنما يدبّر أمورهم المتقدمون على اصطلاح لهم»",
+          "\"It is a city on the coast; they have no king whom they follow; their elders govern them, in a manner they have agreed on.\"",
+          "Yaqut added that a trader coming to the city had to lodge with one of those leaders and ask for his protection.",
+          "Fifty years later, Zakariya al-Qazwini, who died in 1283 CE, gave information close to this about the city's form of government.",
+          "While the 39 tribes governed themselves in this way, the group descended from Qahtan ibn Wa'il, the Maqarri, whose earliest origin was a migration from the city of Sana'a in Yemen, are said to have been the first to arrive in the city; and for that reason the reer Faqi, who descend from them, were given by inheritance the office of judge (qadi) and of imam of the mosques of the city of Mogadishu.",
+          "Cerulli, the man who copied out the manuscript, concluded that from about 900 to 1250 Mogadishu was ruled by a clan alliance: each clan had a head, and justice and religion were reserved for the Banu Qahtan."
+        ],
+        "so": [
+          "Sannadkii 1926, Enrico Cerulli ayaa daabacay warqad Carabi ah oo reer Muqdisho ay gacanta ku hayeen, cinwaankeeduna ahaa “Qissat Al-Muqdisho”, waxaana qoray faqiih reer Muqdisho ah dhammaadkii qarnigii 17aad ama bilawgii qarnigii 18aad.",
+          "Warqaddu waxa ay sheegaysaa in Muqdisho ay soo gaareen qabaa’il carbeed, waxa ayna ahaayeen 39 beelood.",
+          "Warqaddu sidan ayay ku bilaabanaysaa: «اعلم أن أهل المقدشي كانوا أربعين إلا واحد قبائل: منهم اثنا عشر من المقرّى، واثنا عشر من الجُدعتي وستة من العَقبي وثلاثه من العفيفي وستة من الإسماعيلي»",
+          "“Ogow in reer Muqdisho ay ahaayeen 40 qabiil oo hal la’:",
+          "• 12 reer Maqarri ah oo Qaxdaani ah, oo haatan loo wada yaqaan reer Faqi.",
+          "• 12 reer Jidcaati ah, oo haatan loo wada yaqaan Shaanshiye.",
+          "• 6 reer Caqabi ah, oo haatan loo wada yaqaan reer Sheekh.",
+          "• 3 reer Cafiifi ah, oo haatan loo wada yaqaan Gudmane.",
+          "• 6 reer Ismaaciili ah, oo aan la garanayn cidda maanta ka joogta.",
+          "39-kan qabiil ayaa muddo 350 sano ah ka talinayay magaalada Muqdisho, waa intii u dhaxaysay 900 illaa 1250 miilaadiga, waxa ayna ahaayeen gole ka kooban 39 qof oo matalayay 39-ka reer, iyo gole sare ama guurto ka kooban afar madax-beeleed oo loo yiqiin “ArabacaRukun”, mana aysan lahayn suldaan ama hal boqor oo ay ka wada danbeeyaan.",
+          "Yaaquut Al-Xamawi ayaa mar uu ka warramayay magaalada Muqdisho waxa uu ka yiri qarnigii 7aad Hijriyada, waa qarnigii 13aad ee Miilaadigee: «وهي مدينة على ساحل البحر … ولا ملك لهم إنما يدبّر أمورهم المتقدمون على اصطلاح لهم»",
+          "“Waa magaalo Xeebta saaran, boqor ay ka danbeeyaanna maleh, ee odayaashooda ayaa u taliya, hab ay heshiis ku yihiin”.",
+          "Yaaquut waxa uu ku daray in ganacsadaha magaalada yimaada ay waajib ku tahay inuu mid ka mid ah madaxdaas ku dego oo magangelyo ka dalbado.",
+          "Konton sano kaddib, Zakariyaa al-Qazwiini oo dhintay 1283 miilaadiga, ayaa xogtaas mid ka ag dhaw ka bixiyay magaalada hab-maamulkeeda.",
+          "39-ka qabiil ayagoo sidaas isku maamulaya, haddana Qaxdaan Bin Waa’il kooxda kasoo jeedda, waa reer Maqarriye, oo asalkoodi hore kasoo haajirey magaaalada Sanca ee Yaman, ayaa la sheegaa in ay ugu soo horreeyeen magaalada, sidaas darteedna reer Faqi oo dadkaas kasoo jeeda ayaa dhaxal ahaan loo siiyay in ay qabtaan xilka qaadinnimada iyo imaamnimada masaajidda magaalada Muqdisho.",
+          "Cerulli oo ahaa ninkii warqadda farguriga ah soo min-guuriyay, waxa uu ku soo gabagabeeyay in Muqdisho qiyaastii 900 ilaa 1250 uu ka talin jirey isbahaysi-beeleed: beel kasta madax bay lahayd, garsoorka iyo diintana Banuu Qaxdaan ayay u qoondaysneed."
+        ]
+      },
+      {
+        "heading": {
+          "en": "The world: the Abbasids, the Crusaders and the Mongol invasion",
+          "so": "Caalamka: Cabbaasiyiinta, Saliibiyiinta iyo duullaankii Tataarka"
+        },
+        "en": [
+          "Before Mogadishu turned to a united government and a sultan whom all followed, let us glance at the events of the world in that time.",
+          "From the 10th to the 13th centuries, Baghdad was the centre of the Abbasid caliphate, although the caliphate's power had weakened and only its name remained.",
+          "Egypt was taken and ruled by the Fatimids; later the Ayyubids took it from them, and in the end it passed into the hands of the Mamluks.",
+          "Those were the times when Europe rallied together to take back Jerusalem, and launched the successive wars of the Crusades against Syria and Egypt.",
+          "But in the 13th century the whole world, and especially the Islamic world, faced a terrible danger and a storm that came from the east: the invasion of the Mongols, or the Tatars, whichever name is used.",
+          "In 1206, Temujin, known as Genghis Khan, united the tribes scattered across the plains of Mongolia, then launched against China an invasion that spared nothing; when he had finished there, he turned his gaze west, to the Islamic world.",
+          "From 1219 to 1221, the Tatar armies destroyed the Khwarazmian kingdom of Central Asia and Khurasan. The Islamic cities of Bukhara, Samarkand, Merv and Nishapur they turned into places as if never lived in.",
+          "In 1258, that is, 656 of the Hijra, Hulagu, whose grandfather was Genghis Khan, took Baghdad, the seat of the Abbasid caliphate; the last caliph, al-Musta'sim, was done away with there, and what befell Baghdad, history has recorded.",
+          "Two years later, in 1260, the Mamluks of Egypt defeated the Tatars at the battle of 'Ayn Jalut in Palestine, and there halted the Tatar advance to the west and into the Islamic world.",
+          "A century later, the Tatar rulers and kings themselves embraced the religion, turned into Islamic kings, and founded Islamic states.",
+          "Since the Tatars' harshest blows fell on the people and cities of Persia, a great exodus arose from it, as the people living there fled to other parts of the Islamic world such as Anatolia, India, Egypt, and also the coasts of East Africa.",
+          "Sharif Aydarus wrote that the Shanshiya family came from the city of al-Shash, known today as Tashkent, the capital of Uzbekistan, when the Tatars attacked.",
+          "The Yemeni historian Ibn al-Mujawir also noted that an Arab family called the Banu Majid, when they fled, settled in Zafar, Zeila and Mogadishu.",
+          "So the burning of the east, and of the other shore of the Indian Ocean, caused waves of refugees to reach the Benadir coasts of East Africa."
+        ],
+        "so": [
+          "Muqdisho inta aysan u diga-rogan maamul mideysan iyo suldaan laga wada danbeeyo, aan waxyar milicsanno dhacdooyinka caalamka iyo waagaas.",
+          "Qarniyadii 10aad ilaa 13aad, Baghdaad waxay ahayd xarunta khilaafada Cabbaasiyiinta, inkastoo awooddii khilaafadu ay daciiftay, magac uunna uu kasoo haray.",
+          "Masar waxaa la wareegay oo ka talin jirey Faadimiyiinta, oo markii danbe ay Ayuubiyiintu kala wareegeen, ugu danbaynna gacanta Mamaaliikta ku danbaysay.",
+          "Waayadaas waxa ay ahayd markii Yurub ay iskugu habar-wacatay in ay Qudus soo ceshadaan, dagaalladii Saliibiyiinta ee isdaba joogga ahaana kusoo qaadday Shaam iyo Masar.",
+          "Balse qarnigii 13aad ayaa waxaa adduunka oo idil, gaar ahaanna caalamul-islaami waxaa lasoo gudboonaaday khatar carcarteeda leh iyo duufaan dhanka bari uga timid, waa duullaankii Magoolka ama Tataarka kii lagu magacaababa.",
+          "Sannadkii 1206-dii, Temojin oo loo aqoon ogyahay Jinkiz Khaan ayaa mideeyay qabaa’ilkii bana Mangooliya ku kala firirsanaa, keddibna duullaan aan waxba reebin ku ekeeyay Shiinaha, markii uu kasoo fara-xashayna waxa uu soo jalleecay dhanka galbeed iyo caalamkii Islaamka.",
+          "Sannadihii 1219 ilaa 1221, ciidamadii Tataarku waxay burburiyeen boqortooyadii Khawaarizm ee Bartamaha Aasiya iyo Khuraasaan. Magaalooyinkii Islaamka ee Bukhaara, Samarqand, Marw iyo Naysaabuurna wax aan horeyba loo degin ayay u rogeen.",
+          "1258-dii, waa 656dii Hijriyadee, Holaako, oo Jinkiz Khan awoowe u ahaa, ayaa qabsaday Baqdaad, xaruntii khilaafadii Cabbaasiyiinta, khaliifkii ugu danbeeyay ee Mustacsimna meeshaas ayaa looga takhalusay, Baqdaad wixii helayna taariikhdaa xustay.",
+          "Laba sano kaddib, 1260-kii, Mamaaliiktii Masar ayaa Tataarka ku jebiyay macrakadii Cayn Jaaluut ee Falastiin, halkaasna ay ku hakiyeen siqiddii Tataarka ee dhanka galbeed iyo caalamul-Islaami.",
+          "Qarni keddib, taliyayaashii iyo boqorradii Tataarka qudhooda ayaa diinta qaatay, oo isu rogay boqorro islaami ah oo dawlado islaam aasaasay.",
+          "Maadaama dharbaaxooyinkii ugu darnaa ee Tataarku ay ku habsadeen dadka iyo magaalooyinka Faaris, waaa halkaas ka dhashay qax fara badan oo dadkii halkaas ku noolaa ay u qaxaan daafaha kale ee caalamka Islaamka sida: Anaadool, Hindiya, Masar iyo weliba xeebaha bariga Afrika.",
+          "Shariif Caydaruus waxa uu qoray in qoyska Shanshiya ay ka yimaadeen magaalada al-Shaash, oo maanta loo yaqaanno Tashkent caasimadda dalka Uzbekistan, markii Tataarku soo weeraray.",
+          "Taariikhyahanka reer Yaman ee Ibnul-Mujaawir isna waxa uu xusay in qoys Carbeed oo la oran jiray Banuu Majiid markii ay qaxeen ay kala degeen: Zafaar, Zaylac iyo Muqdisho.",
+          "Haddaba, gubashadii bariga iyo daanta kale ee badweynta Hindiya, waxa ay dhalisay in mawjado qaxooti ah ay soo gaaraan xeebaha Banaadir ee bariga Afrika."
+        ]
+      },
+      {
+        "heading": {
+          "en": "The Fakhr al-Din sultanate",
+          "so": "Saldanaddii Fakhruddiin"
+        },
+        "en": [
+          "Let us return to Mogadishu and its government: we were at the point where 39 clans ruled the city through an alliance and a political sharing of power.",
+          "We continue reading the manuscript \"Qissat al-Muqdisho\"; it says: «وبعد ذلك جاء رجل غريب من بنى قصان يقال له أبو بكر بن فخر الدين »",
+          "\"After that a stranger came to the city, of the Banu Qassan, called Abu Bakr ibn Fakhr al-Din.\"",
+          "And it was in the 13th century that this Arab religious man, called Abu Bakr ibn Fakhr al-Din, was crowned sultan of the city, because of wonders they saw in him; and he promised that the Qahtan clan, the reer Maqarri, would be his deputies and would keep the office of judge as before; and there the council of the \"Arba'a Rukun\" turned into a shura council, or advisers of the sultan.",
+          "Here the city's first hereditary sultanate was founded; it is called \"the Sultanate of Mogadishu\" or \"the Fakhr al-Din Sultanate\", and it ruled for a period of three centuries and more, while in the 13th and 14th centuries it brought Mogadishu to its highest level of development.",
+          "Among the architecture and building traces this sultanate left, still standing today, is the Friday mosque (Jaamac) of Xamar Weyne, on whose minaret is written: «ابتداء لعمارة هذه المنارة في أول شهر المحرم الذي هو من شهور سنة ست وثلاثين وستمائة»",
+          "\"The building of this minaret began on the first of the month of Muharram, in the year 636.\"",
+          "The minaret is round, built of coral stone, and divided by nine ring-shaped bands; its small windows look like arrow slits.",
+          "The architecture scholar La Lomia said of this minaret: \"this minaret deserves to be the emblem of the city.\"",
+          "Thirty years later, in the year 667 of the Hijra, which corresponds to 1269 CE, two mosques were built that entered history.",
+          "One is the Fakhr al-Din mosque in the Xamar Weyne district, whose mihrab is made of marble: it is the only marble mihrab found on the whole coast of East Africa.",
+          "The inscription on it says it was completed in the month of Sha'ban 667, and it mentions the name \"Hajji ibn Muhammad ibn 'Abdallah\".",
+          "The other is the Arba'a Rukun mosque, built by Khusraw ibn Muhammad al-Shirazi.",
+          "The names of the sultans of this sultanate, and the order in which they followed one another, are drawn from the remains of coins found in Mogadishu, on which the names of these sultans are engraved.",
+          "In 1957 a British historian called Freeman-Grenville examined more than 7,500 coins found in Mogadishu, and confirmed that they mention the names of at least twenty-six sultans.",
+          "Among those sultans:",
+          "• Abu Bakr ibn Muhammad",
+          "• al-Rahman ibn al-Musa'id",
+          "• Yusuf ibn Sa'id",
+          "• Sultan Muhammad al-Mujahid",
+          "• Sultan 'Umar",
+          "• Rasul ibn 'Ali",
+          "• Yusuf ibn Abi Bakr",
+          "• al-Malik Sa'd",
+          "• Zubayr ibn 'Umar",
+          "• 'Ali ibn Yusuf",
+          "Most of these sultans are dated to the 14th and 15th centuries, and the order in which they came is not certain; the only sultan whose coins bear a year is Abu Bakr ibn Muhammad, in the year 722 of the Hijra, which corresponds to 1322–1323 CE.",
+          "Ibn Hajar al-'Asqalani included in his list of people who died in the year 836 of the Hijra, 1432 CE:",
+          "«على بن يوسف بن عمر بن أنور صاحب مَقِدْشُوه في عصرنا، ولقبه: المؤيد ابن المظفر بن المنصور»",
+          "The best information on this sultanate's history, as a picture of society, was given by the Moroccan traveller Ibn Battuta; so let us say something of his account."
+        ],
+        "so": [
+          "Aan dib ugu noqonno Muqdisho iyo maamulkeeda, waxa ay inoo maraysay ayadoo 39-beelood ay magaalada si gaashaanbuursi iyo qoondo siyaasadeed ah uga taliyaan.",
+          "Warqaddii “Qissat Al-Muqdisho” ayaan sii akhrinaynaaye, waxa ay leedahay: «وبعد ذلك جاء رجل غريب من بنى قصان يقال له أبو بكر بن فخر الدين »",
+          "“Keddib waxaa magaalada yimid nin shisheeye ah oo reer Banii Qassaan ah, lana odhan jirey Abuu Bakar bin Fakhruddiin”.",
+          "Waana qarnigii 13aad markii wadaadkan carbeed ee la odhan jirey Abuubakar Bin Fakhruddiin loo caleemasaaray suldaannimada magaalaada, karaamooyin ay ka arkeen aawadeed, asna waxa uu ballan-qaaday in beesha reer Qaxdaan, waa reer Maqarri e, ay noqonayso ku-xigeennadiisa, qaadinnimadiina ay sideedii u hayn doonto, halkaasna golihii “arbacarukun” waxa uu isku beddelay gole shuuro ama la teliyaasha suldaanka.",
+          "Halkaan waxaa ka aasaasmatay saldanaddii ugu horreysay oo dhaxaltooyo ah oo ay magaaladu yeelatay, waxaana lagu magacaabaa “Saldanaddii Muqdisho” ama “Saldanaddii Fakhruddiin”, waxa ayna talinaysay muddo saddex qarni iyo googo’ ah, ayadoo qarnigii 13aad illaa 14aad Muqdisho gaarsiisay heerkii ugu sarreeyay oo horumar ah.",
+          "Waxaa kamid ah micmaariyadda iyo raadadka dhisme ee saldanaddaan ka haray, illaa haddana taagan: Masjid Jaamaca Xamar Weyne, oo waxaa minaaraddiisa ku qoran: «ابتداء لعمارة هذه المنارة في أول شهر المحرم الذي هو من شهور سنة ست وثلاثين وستمائة»",
+          "\"Bilowga dhismaha minaaraddan wuxuu ahaa kowda bisha Muxarram, sannadkii 636.\"",
+          "Minaaraddu waa wareeg, dhagax-badeed laga dhisay, waxaana kala qaybiya sagaal xariijin oo giraangir ah, Daaqadaheeda yaryarina waxay u eg yihiin godad fallaareed.",
+          "Aqoonyahanka Micmaariyadda ee La Lomia ayaa waxa uu yiri mar uu ka hadlayay minaaraddaan: “minaaraddan ayaa mudan inay noqoto astaanta magaalada.”",
+          "Soddon sano kaddib, sannadkii 667 Hijriyada, oo ku beegan 1269-kii Miilaadiga, waxaa la dhisay laba masjid oo taariikhda galay.",
+          "Mid waa masjidka Fakhruddiin ee degmada Xamarweyne, oo mixraabkiisa marmar laga sameeyay, Waana mixraabka keliya ee marmar ah oo xeebta Bariga Afrika oo dhan laga helay.",
+          "Qoraalka ku qorani waxa uu sheegaa in uu dhammaaday bishii Shacbaan 667, wuxuuna xusaa magaca \"Xaaji bin Muxammad bin Cabdallaah\".",
+          "Kan kalena waa masjidka Arbac Rukun, oo uu dhisay Khusraw bin Muxammad al-Shiiraazi.",
+          "Magacyada iyo sida ay isugu xig-xigaan salaadiinta saldanaddaan ayaa waxaa laga tixraacay haraadiga qadaadiicda iyo lacagaha laga helay Muqdisho, kuwaasoo ay ku xardhan yihiin magacyada salaadiintan.",
+          "Sannadkii 1957, taariikhyahan Ingiriis ah oo la yiraahdo Freeman-Grenville ayaa baaritaan ku sameeyay in ka badan 7,500 qadaadiic oo Muqdisho laga helay, Wuxuuna xaqiijiyay in ay xusayaan ugu yaraan lix iyo labaatan suldaan magacyadood.",
+          "Waxaa kamid ah suldaannadaas:",
+          "• Abuu Bakar bin Muxammad",
+          "• al-Raxmaan bin al-Musaacid",
+          "• Yuusuf bin Saciid",
+          "• Suldaan Muxammad al-Mujaahid",
+          "• Suldaan Cumar",
+          "• Rasuul bin Cali",
+          "• Yuusuf bin Abii Bakar",
+          "• al-Malik Sacd",
+          "• Zubayr bin Cumar",
+          "• Cali bin Yuusuf",
+          "Suldaammadan ayaa badankood lagu xadeeyaa qarniyadii 14aad iyo 15aad, ayada oo aan la hubin sida ay u kala horreeyaan, Suldaanka keliya ee qadaadiicdiisa sannad lagu xusayna waa Abuu Bakar bin Muxammad, sannadkii 722 Hijriyada, oo ku beegan 1322–1323 miilaadiga.",
+          "Ibnu Xajar al-Casqalaani wuxuu liiska dadkii dhintay sannadkii 836 Hijriyada, 1432 miilaadiga, ku daray:",
+          "«على بن يوسف بن عمر بن أنور صاحب مَقِدْشُوه في عصرنا، ولقبه: المؤيد ابن المظفر بن المنصور»",
+          "Taariikhda Saldanaddan waxaa xogta ugu fiican ee sawir bulsheed ah ka biixyay dalmareenka reer Morooko ee Ibnu Batuuta, aan warkiisa wax ka dhahno haddaba."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Ibn Battuta and Mogadishu (1331)",
+          "so": "Ibnu Batuuta iyo Muqdisho (1331)"
+        },
+        "en": [
+          "Ibn Battuta's name is Abu 'Abdallah Muhammad ibn 'Abdallah al-Tanji. He was born in the city of Tangier in northern Morocco, in the year 703 of the Hijra, which corresponds to 1304 CE.",
+          "In 1325, aged twenty-one, he set out from Tangier for the pilgrimage, but that trip turned into a journey of thirty years.",
+          "He set foot in North Africa, Egypt, Syria, the Hijaz, Iraq and Persia; the coasts of East Africa; Anatolia and Russia; India, where he became a judge in Delhi; the Maldive islands; China; and finally al-Andalus and the kingdom of Mali in West Africa.",
+          "The total distance he covered is estimated at 100,000 kilometres.",
+          "When he returned to Morocco, at the request of the sultan of the Marinid state he set about recording the information of his travels, and he composed his famous book: «تحفة النظار في غرائب الأمصار وعجائب الأسفار»",
+          "So, Ibn Battuta reached the coasts of Somalia, and left us an account of the two coastal towns of Zeila and Mogadishu.",
+          "Since it is the history of Mogadishu we are sitting with now, we will give the information he left about Mogadishu; the north and Zeila we will take up in later sessions, with the history of the towns and governments of the north, God willing.",
+          "It is around the year 731 of the Hijra, which corresponds to 1330–1331 CE. The place is the Indian Ocean, the Benadir coast: a trading ship that set sail from Zeila, after fifteen nights at sea, has come to a stop.",
+          "Before the ship they were on had even come in from the sea, small boats from the city drew up beside it, carrying young men with dishes of food, and they climbed aboard the ship.",
+          "Each man went to one of the travellers, set the dish he carried before him, and said: «هذا نزيلي»",
+          "\"This man is my guest.\"",
+          "That trader lodges in that man's house; that man takes charge of his selling and buying, and the city knows the trader through him.",
+          "When they came to Ibn Battuta, they were told that this man was not a trader and was not here to trade, but was a jurist; so they said: «هذا نزيل القاضي»",
+          "\"This man is the guest of the city's judge.\"",
+          "Describing the city, Ibn Battuta said: «وهي مدينة متناهية في الكبر، وأهلها لهم جمال كثيرة ينحرون منها المئين في كل يوم، ولهم أغنام كثيرة وأهلها تجار أقوياء وبها تصنع الثياب المنسوبة إليها التي لا نظير لها، ومنها تحمل إلى ديار مصر وغيرها»",
+          "\"It is a very large city; its people keep many camels and sheep, and slaughter hundreds of them every day; they are traders, and in the city is made the cloth that bears its name, which has no equal, and it is marketed to Egypt and elsewhere.\"",
+          "When he went further into the city and met its sultan, he said of him: «واسمه أبو بكر بن الشيخ عمر، وهو في الأصل من البربرة وكلامه بالمقدشيّ، ويعرف اللسان العربيّ»",
+          "\"His name is Abu Bakr ibn Sheikh 'Umar; he is of Barbara origin; he speaks the Mogadishan language, and he knows Arabic.\"",
+          "Barbara is the name by which the Arabic sources called the Somali, and Ali Abdirahman Hersi holds that this sultan was Somali.",
+          "Speaking of the food of the people of Mogadishu, he said: «وطعامهم الأرز المطبوخ بالسّمن يجعلونه في صحفة خشب كبيرة»",
+          "\"Their food is rice cooked with ghee, which they serve in large wooden platters\"; he also said that they pour chicken stew, fish and vegetables over the rice.",
+          "Then he added: «والواحد من أهل مقدشو يأكل قدر ما تاكله الجماعة منّا»",
+          "\"One person of Mogadishu eats as much as a whole group of us eats.\"",
+          "So the people of Mogadishu do not enjoy their food for nothing: the appetite runs in the family.",
+          "He described them as wearing a waist-cloth tied around the middle, not knowing trousers (perhaps it is the macawis), and on top a shirt or Egyptian tunic, with a turban on the head.",
+          "Friday came, and people gathered at the Friday mosque; the sultan attended too, coming out of his maqsura, and he stood over the grave of his father, buried in the mosque courtyard, and prayed for him.",
+          "When the prayer was over, the sultan walked home, with the people following behind him and the soldiers walking around him.",
+          "On Saturday, people gather at the sultan's door: the judge, the jurists, the sharifs and the scholars, each group with its own wooden seat.",
+          "After the meal, the council of justice sits:",
+          "«فما كان متعلّقا بالأحكام الشرعيّة حكم فيه القاضي وما كان من سوى ذلك حكم فيه أهل الشورى وهم الوزراء والأمراء»",
+          "\"Whatever concerns the rulings of the Sharia, the judge decides. Everything else, the people of the shura decide: the ministers and the emirs.\"",
+          "Ibn Battuta set out from Mogadishu and went on by way of Mombasa and Kilwa.",
+          "Ibn Battuta's account serves as an eyewitness that sheds light for us on the government and the way of life of Mogadishu's society in the 14th century."
+        ],
+        "so": [
+          "Ibnu Batuuta magaciisu waa Abuu Cabdillaahi Muxammad bin Cabdillaahi Al-Tanji, Wuxuu ku dhashay magaalada Tanja ee waqooyiga Marooko, sannadkii 703 Hijriyada, oo ku beegan 1304-tii Miilaadiga.",
+          "Sannadkii 1325-tii, isagoo kow iyo labaatan jir ah, ayuu Tanja uga ambabaxay xajka, balse safarkaasi ayaa wuxuu isu rogay socdaal soddon sano qaatay.",
+          "Wuxuu cagta mariyay Waqooyiga Afrika, Masar, Shaam, Xijaas, Ciraaq iyo Faaris; xeebaha Bariga Afrika; Anaatool iyo Ruushka; Hindiya, oo uu qaaddi ka noqday Dehli; jasiiradaha Maldives; Shiinaha; ugu dambayntiina Andalus iyo boqortooyadii Maali ee Galbeedka Afrika.",
+          "Isugeynta masaafada uu jaray ayaa lagu qiyaasaa 100 kun oo kiiloomitir.",
+          "Markii uu Marooko dib ugu noqday, ayaa dalab uga yimid suldaankii dawladdii Marriiniyada awgiis, uu u qalab qaatay in uu diiwaangeliyo xogta dalmarkiisa, waxa uuna allifay kitaabkiisa caanka ah ee: «تحفة النظار في غرائب الأمصار وعجائب الأسفار»",
+          "Haddaba, Ibnu Batuuta waxa uu soo gaaray xeebaha Soomaaliya, waxa uuna warbixin inooga reebay labada magaala-xeebeed ee Saylac iyo Muqdisho.",
+          "Maadaama taariikhda Muqdisho aan hadda u fadhinnana, waxa aan soo gudbinaynaa xogtii uu ka reebay Muqdisho, waqooyiga iyo Saylacna fadhiya danbe iyo taariikhda magaalooyinka iyo talisyada waqooyiga ayaan kusoo qaadan doonnaa Haddii Rabbi inoo oggolaado.",
+          "Waa qiyaastii sannadkii 731-kii Hijriyada, oo ku beegan 1330–1331-kii Miilaadiga. Goobtuna waa badweynta Hindiya, xeebta Banaadir, Markab ganacsi oo Saylac kasoo shiraacday, shan iyo toban habeenna badda kusoo jirey, ayaa isa soo taagay.",
+          "Markabkii ay saarnaayeen intii uusan badda kasoo dhammaan ayaa waxaa lasoo istaagay doomo yaryar oo magaalada ka yimid, ayna saaran yihiin dhallinyaro weelal cunto ku jirto wata, markabkii ayayna soo fuuleen.",
+          "Nin walba waxa uu u tegayay mid kamid ah dadkii safarka ahaa, weelkii uu waday ayuuna hortiisa dhigaa, waxa uuna ku dhahaa: «هذا نزيلي»",
+          "“Kani aniguu marti ii yahay”",
+          "Ganacsadahaasi guriga ninkaas ayuu degayaa, ninkaas ayaa iibkiisa iyo gadashadiisa u qaabilsan, magaaladuna isaga ayay ku taqaannaa.",
+          "Markii Ibnu-Batuuta lasoo gaaray, waxaa la isku sheegay ninkaani inuusan ganacsade ahayn, ganacsina u socone, uu yahay nin faqiih ah, markaas ayay dheheen: «هذا نزيل القاضي»",
+          "“Ninkani qaadiga magaalada ayuu marti u yahay”",
+          "Ibnu-Batuuta markii uu magaalada tilmaamayay waxa uu yiri: «وهي مدينة متناهية في الكبر، وأهلها لهم جمال كثيرة ينحرون منها المئين في كل يوم، ولهم أغنام كثيرة وأهلها تجار أقوياء وبها تصنع الثياب المنسوبة إليها التي لا نظير لها، ومنها تحمل إلى ديار مصر وغيرها»",
+          "“Waa magaalo aad u weyn, dadkeeduna geel iyo ari badan ayay dhaqdaan, maalin walbana boqollaal ayay ka gawracaan, waana ganacsato, waxaana magaalada lagu sameeyaa dharka magaceeda leh, taasoo wax loo dhigo aan jirin, waxaana loo suuqgeeyaa Masar iyo meelo kale”.",
+          "Markii uu magaalada horey usoo galay, lana kulmay suldaanka magaalada waxa uu ka sheegay: «واسمه أبو بكر بن الشيخ عمر، وهو في الأصل من البربرة وكلامه بالمقدشيّ، ويعرف اللسان العربيّ»",
+          "“Magaciisu waa Abuu Bakar Bin Sheekh Cumar, waxa uu kasoo jeedaa Barbarta, wuxuu ku hadlaa af-Maqdishi, Carabigana wuu yaqaan”",
+          "Barbara waa magaca ilaha Carbeed ugu yeeri jireen Soomaalida, Cali Cabdiraxmaan Xirsina wuxuu qabaa in suldaankani ahaa Soomaali.",
+          "Mar uu ka hadlayay cuntada dadka reer Muqdisho waxa uu yiri: «وطعامهم الأرز المطبوخ بالسّمن يجعلونه في صحفة خشب كبيرة»",
+          "“Cuntadoodu waa bariis subag lagu kariyay, waxa ayna ku guraan xeerooyin waaweyn oo geed ka samaysan”, waxa kaloo uu sheegay in ay maraqa digaagga, kalluun iyo khudaar ay bariiska dusha uga daraan.",
+          "Markaasuu ka daba geeyay: «والواحد من أهل مقدشو يأكل قدر ما تاكله الجماعة منّا»",
+          "“Halka qof ee reer Muqdisho ah wuxuu cunaa inta koox innaga naga mid ahi cunto”.",
+          "Show reer Muqdishoodka bilaash uma cunto macaana, bahashu asal iyo ab kasoo gaar bay ka tahay.",
+          "Wuxuu tilmaamay in ay xirtaan gunti-hoosaad, dhexda laga xirto, oo ma yaqaannaan surweellada, malaha waa Macawista, qaarka sarena shaar ama qamiis masri ah bay ka xirtaan, cimaamadna madaxay saartaan.",
+          "Jimcadii baa la gaaray, masjid Jaamaca ayaa la iskugu tegay, suldaankuna waa kasoo qaybgalay asagoo maqsuuradiisa kasoo baxay, wuxuuna dul istaagay oo u duceeyay qabriga aabihiis oo ku aasan barxadda masjidka.",
+          "Markii salaadda laga baxday, suldaanku lug ayuu gurigiisa ku aaday, dadkuna way daba socdeen, ciidankuna hareeraha ayay ka socdeen.",
+          "Maalinta Sabtida, dadku albaabka Suldaanka ayay isugu yimaadaan. Qaaddiga, fuqahada, shurafada iyo culimada, Koox kasta kursi alwaax ah oo u gaar ah ayay leedahay.",
+          "Cuntada kaddib, golaha garsoorka ayaa fadhiista:",
+          "«فما كان متعلّقا بالأحكام الشرعيّة حكم فيه القاضي وما كان من سوى ذلك حكم فيه أهل الشورى وهم الوزراء والأمراء»",
+          "\"Wixii ku saabsan xukunka shareecada, qaaddiga ayaa xukuma. Wixii kale, ahlu-shuurada ayaa xukuma, oo ah wasiirrada iyo amiirrada.\"",
+          "Ibnu-Batuuta waxa uu ka ambabaxay Muqdisho, waxa uuna sii maray Mombasa iyo Kilwa.",
+          "Xogta Ibnu-Batuuta ayaa noqonaysa markhaati goob-joog ah oo wax inooga iftiiminaysa xaalka maamul iyo hab-nololeedka bulshada Muqdisho ee qarnigii 14aad."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Mogadishu's development and connections",
+          "so": "Horumarkii iyo xiriirkii Muqdisho"
+        },
+        "en": [
+          "Moving on from Ibn Battuta's account, and still in the middle of the history of the Fakhr al-Din Sultanate: Mogadishu was not only a centre of trade; it was also one of the capitals where religious learning was pursued and which produced scholars.",
+          "The Hadrami historian Ba Makhrama told of a student called Muhammad ibn 'Alawi, who died in the year 767 of the Hijra, corresponding to 1366, and included in his biography:",
+          "«فسافر إلى مقدشوه، وقرأ على الفقيه ابن عبد الصمد هذه الكتب المذكورة قراءة إتقان؛ كل كتاب في سنة»",
+          "\"He travelled to Mogadishu, and studied those books with the jurist called Ibn 'Abd al-Samad.\"",
+          "Ibn Battuta himself met in India a jurist of Mogadishu called Sa'id, who had travelled to China.",
+          "History also records that the Ming dynasty of China received envoys from Mogadishu in 1416 and 1421, and that China likewise sent envoys and trading voyages to Mogadishu.",
+          "In 1445, the forces of Mogadishu were part of an Islamic alliance that fought the Abyssinian king Zara Ya'qob at the battle of Gomit.",
+          "At the end of the 15th century we find traders of Mogadishu coming regularly to the Hijaz, whom the texts called \"al-Maqadisha\".",
+          "In the later times of this kingdom its power weakened, and the historical sources report that small governments were founded under it, tracing their descent to different clans and alliances.",
+          "Dr. Ali Abdirahman Hersi lists several governments that took power from one another in the 15th century, among them: Halwani, ZuZni and Shiraz.",
+          "At the end of the 15th century and the beginning of the 16th, the sultanate of Mogadishu was taken over by a family called \"Muzaffar\".",
+          "The first document containing the name Muzaffar is a letter freeing a slave, written on 17 Rabi' al-Awwal 981 of the Hijra, which corresponds to 1573 CE:",
+          "«وكان دولة السلطان مظفر ابن الملك الناصر»",
+          "On 3 January 1499, Portuguese ships returning from India reached the coasts of Mogadishu, led by the famous sailor Vasco da Gama, and the description they gave of the city says:",
+          "\"Before us appeared a very large city with houses of several storeys, great palaces in its centre and four towers around it; it faces the sea, it belongs to and is inhabited by Muslims, and its name is Mogadishu.\"",
+          "At the time the Muzaffar sultanate ruled Mogadishu, the Ajuran sultanate of the Shabelle river valley grew strong and powerful, and an alliance formed between the two sultanates: the interior and inland country was ruled by the Ajuran, while Mogadishu and the coastal town were ruled by the Muzaffar.",
+          "The history of the Ajuran kingdom, its rule and its relations with the Muzaffar, we will tell in another session and in the history of that kingdom, God willing.",
+          "The second phase of the Sultanate of Mogadishu, that of the Muzaffar, came to an end in the 17th century CE, when a new power and another government took their place."
+        ],
+        "so": [
+          "Markaan kasoo gudubno xogta Ibnu-Batuuta, welina waxaan dhexda uga jirnaa taariikhda Saldanaddii Fakhruddiine, Muqdisho kuma koobnayn xarun ganacsi, waxaase u raacay in ay ahayd mid kamid ah caasimadaha cilmiga diinta laga raacdo ee culimada soo saarta.",
+          "Taariikhyahanka reer Xadramawt ee Baa Makhrama waxa uu ka warramay arday la odhan jirey Muxammad Bin Calawi, oo dhintay sannadkii 767 Hijriyada, oo ku beegan 1366-kii, waxa uu siiradiisa ku daray:",
+          "«فسافر إلى مقدشوه، وقرأ على الفقيه ابن عبد الصمد هذه الكتب المذكورة قراءة إتقان؛ كل كتاب في سنة»",
+          "“Waxa uu u safray Muqdisho, waxa uuna kutubtaas kusoo akhriyay Faqiiha la yiraahdo Ibnu Cabdi-Samad”.",
+          "Ibnu Battuuta laftiisu wuxuu Hindiya kula kulmay faqiih reer Muqdisho ah oo la oran jiray Saciid, una safray Shiinaha.",
+          "Waxa kaloo taariikhdu xustaa in Boqortooyadii Shiinaha ee Ming ay qaabishay ergooyin ka yimid Muqdisho sannadihii 1416 iyo 1421, sidoo kalena Shiinuhu uu ergooyin iyo safarro ganacsiba u diray Muqdisho.",
+          "Sannadkii 1445, ciidamada Muqdisho waxay ka mid ahaayeen isbahaysi islaami ah oo dagaalkii Gomit kula dagaallamay boqorka Xabashida, Zarca Yacqoob.",
+          "Dhammaadkii qarnigii 15aad, waxaan helaynaa ganacsato reer Muqdisho ah oo si joogto ah Xizaaj u imaan jirey in dhiganayaashu ugu yeeri jireen “Al-Maqaadisha”.",
+          "Waayihii danbe ee boqortooyadan, waxaa soo daciiftay awooddeedii, waxaana ilaha-taariikhdu werinayaan in ay ka hoos aasaasmeen maamullo yaryar oo reero iyo isbahaysiyo kala duwan ku abtirsada.",
+          "Dr. Cali Cabdiraxmaan Xirsi waxa uu taxaa dhawr maamul oo qarnigii 15aad midba midka kale xukunka kala wareegay, ayna kamid ahaayeen: Xalwaani, ZuZni iyo Shiiraaz.",
+          "Dhammaadkii qarnigii 15aad iyo bilawgii qarnigii 16aad waxaa saldanaddii Muqdisho la wareegay qoys la yiraahdo “Muzaffar”.",
+          "Qoraalka ugu horreeya ee magaca Muzaffar ku jira waa warqad addoon lagu xoreeyay, oo la qoray 17-kii Rabiicul-Awwal 981 Hijriyada, oo ku beegan 1573 miilaadiga:",
+          "«وكان دولة السلطان مظفر ابن الملك الناصر»",
+          "3-dii Jannaayo 1499-kii, maraakiib Burtaqiis ah oo kasoo laabtay Hindiya ayaa xeebaha Muqdisho soo gaaray, waxaana hoggaaminayay badmaaxii caanka ahaa ee Vasco da Gama, tilmaamtii ay ka bixiyeen magaaladana waxa ay odhanaysaa:",
+          "“Waxaa naga soo hor baxday magaalo aad u baaxad weyn, guryeheeduna dabaqyo yihiin, qasriyo waaweynna bartanka uga yaallaan, afar minaaradoodna ku wareegsan yihiin, waxa ayna u jeeddaa dhanka badda, waxaana iska leh oo deggan dad muslimiin ah, magaceeduna waa Muqdisho”.",
+          "Goortii ay reer Muzaffar saldanaddoodu Muqdisho ka talinaysay, waxaa soo xoogaystay oo awood yeeshay saldanaddii Ajuuraan ee dooxada webiga Shabeelle, halkaasna waxaa ka abuurmay isbahaysi labada saldanadood ay yeesheen: daakhilka iyo dhulka gudaha waxaa xukumayay Ajuuraan, halka Muqdisho iyo magaala-xeebeeddana ay reer Muzaffar ka talinayeen.",
+          "Taariikhda boqortooyada Ajuuraan, taliskeedii iyo xiriirkeedii Muzaffarba fadhi kale iyo Taariikhda boqortooyadaas ayaan uga warrami doonnaa Idanka Rabbi.",
+          "Saldanaddii Muqdisho wejigeedii labaad ee reer Muzaffar ayaa waxa uu soo gabagaboobay qarnigii 17aad ee miilaadiga, halkaasoo booskoodii awood cusub iyo talis kale la wareegay."
+        ]
+      },
+      {
+        "heading": {
+          "en": "Summary",
+          "so": "Soo koobid"
+        },
+        "en": [
+          "So, to sum up, we have seen:",
+          "• There are accounts indicating that at the start of the Common Era and before, a town called Serapion stood on the site of Mogadishu.",
+          "• Oral tradition and some sources say that the Himyarites set foot in the city and at one time ruled it.",
+          "• We have seen that Xamar was the earlier town, and after it fell into ruin Mogadishu was built on its site; and that when Brava, Merca and Warsheikh are added to it, together they are called Benadir.",
+          "• From the very beginning of Islam there began the waves of migrants streaming onto the Benadir coasts, first among them the Zaydis, the people of al-Ahsa and the people of Shiraz.",
+          "• Mogadishu's history records that its government was reserved for 39 clans, and that the higher council was called the Arba'a Rukun.",
+          "• Then they crowned as sultan a man called Abu Bakr ibn Fakhr al-Din, and there the Fakhr al-Din Sultanate was founded, which ruled for three centuries and more.",
+          "• While that sultanate held office, Mogadishu reached its highest level in building, trade, religion and foreign ties, and the traveller Ibn Battuta visited it.",
+          "• The Fakhr al-Din Sultanate was succeeded on the throne by the Muzaffar Sultanate, which carried on for nearly two centuries after it."
+        ],
+        "so": [
+          "Haddaba isku soo xooriyoo, waxa aan soo aragnay:",
+          "• Waxaa jira oo la hayaa warbixinno tilmaamaya in bilawgii miilaadiyada iyo kahorba ay Muqdisho booskeeda magaalo Serapion la yiraahdo ku tiillay.",
+          "• Waxaa hidde-afeedka iyo xogaha qaar ay sheegaan in reer Ximyar ay magaalada soo caga-dhigteen oo ay mar ka talinayeen.",
+          "• Waxaan soo aragnay in Xamar ay ahayd magaaladii hore, keddib markii ay burburtayna booskeedii laga yagleelay Muqdisho, markii loo geeyo Baraawe, Marka iyo Warshiikhna la isku odhanayo Banaadir.",
+          "• Bilawgii Islaamkaba waxaa soo bilawday mawjadaha muhaajiriinta kusoo qulqulayay xeebaha Banaadir, ayna ugu horreeyeen: Saydiyiintii, reer Axsaa iyo reer Shiiraaz.",
+          "• Muqdisho waxa ay taariikhdeedu xustaa in 39-beelood ay maamulkeeda u qoondaysneed, golaha sarena la odhan jirey ArabacaRukun.",
+          "• Keddibna ay suldaannimo u cimaamadeen nin la odhan jirey Abuubakar Bin Fakhruddiin, halkaasna ay ka aasaasmatay Saldanaddii Fakhruddiin oo talinaysay muddo saddex qarni iyo googo’ ah.",
+          "• Intii ay Saldanaddaas xilka haysay, Muqdisho waxa ay gaartay heerkeedii ugu sarreeyay ee dhisme, ganacsi, diin iyo xiriir-dabadeedba, waxaana soo booqday dalmareenkii Ibnu-Batuuta.",
+          "• Saldanaddii Fakhruddiin waxaa kursiga uga danbeeyay Saldanaddii Muzaffar oo gadasheed laba qarni wax ku dhaw sii shaqaynaysay."
+        ]
+      },
+      {
+        "heading": {
+          "en": "The next session",
+          "so": "Fadhiga xiga"
+        },
+        "en": [
+          "Let today's session end there.",
+          "In the 7th, 8th and 9th sessions of this series we will discuss and look at the history and events of the northern regions of Somalia, God willing.",
+          "Until then, goodbye."
+        ],
+        "so": [
+          "Fadhiga Maanta intaas ha inoo joogo.",
+          "Waxa aan fadhiga 7aad, 8aad iyo 9aad ee Taxanahan uga hadli doonnaa oo aan milicsan doonnaa taariikhda iyo dhacdooyinka deegaannada waqooyi ee Soomaaliya, Haddii Eebbe inoo oggolaado.",
+          "Sidaas iyo Nabadgelyo."
+        ]
+      }
+    ],
+    sources: ["معجم البلدان (ياقوت الحموي)", "Ibn Battuta, Tuhfat al-Nuzzar (Rihla)", "بغية الآمال في تاريخ الصومال (الشريف عيدروس)", "Iscrizioni e documenti arabi per la storia della Somalia", "The Periplus", "The Arab Factor in Somali History", "The Origins and Development of Mogadishu, AD 1000 to 1850", "Antiche moschee di Mogadiscio", "Taariikhda Afka iyo Bulshada Soomaaliyeed", "Ibn Sa'id al-Maghribi, Kitab Bast al-Ard"]
+  },
+  {
+    id: 7,
+    part: 2,
     years: { en: "c. 900s – 1200s CE", so: "Qiyaastii qarnigii 10aad – 13aad" },
     title: { en: "The Third Migration", so: "Geeddigii 3aad" },
     summary: {
@@ -2212,21 +2742,6 @@ const events = [
       so: "Sheekooyinka Soomaalidu waxay sheegaan imaatinkii Sheekh Ismaaciil Jabarti (Daarood) qiyaastii qarnigii 10aad ama 11aad, iyo Sheekh Isxaaq qiyaastii laba qarni ka dib. Lewis wuxuu qabaa in sheekooyinkaas qaarkood ay khuraafaad yihiin, balse ay muujinayaan fiditaankii dhabta ahaa ee qabaa'ilkaas. Qarnigii 13aad, qaybo Hawiye ah ayaa degganaa meel u dhow Marka. Juqraafiyaha Ibnu Saciid ayaa taas qoray, waana xusitaankii ugu horreeyay ee la ogyahay ee qolo Soomaaliyeed."
     },
     sources: ["A Modern History of the Somali", "Ibn Sa'id al-Maghribi, Kitab Bast al-Ard"]
-  },
-  {
-    id: 7,
-    part: 2,
-    years: { en: "800s – 1600s", so: "Qarnigii 9aad – 17aad" },
-    title: { en: "The Rulers of Mogadishu", so: "Maamulladii Muqdisho" },
-    summary: {
-      en: "The 39 families, the Fakhr ad-Din sultans, Ibn Battuta's visit in 1331, and the Muzaffar dynasty.",
-      so: "39-kii Qoys, saladiintii Fakhrudiin, booqashadii Ibnu Batuuta 1331 iyo boqortooyadii Muzaffar."
-    },
-    details: {
-      en: "In the 9th century the Arabs of Mogadishu were made up of 39 families. To protect the city's independence, its people formed a shared government of four clans, known as \"the Four Seats of Xamar\", which ran the city for about 300 years. In the 13th century Fakhr ad-Din built, in 1271, the mosque in Xamar Weyne that still bears his name, and his son Abu Bakr became sultan. In 1331 the traveller Ibn Battuta found a very large city of strong merchants, famous for cloth that was exported to Egypt. Its sultan, Abu Bakr ibn Shaykh Umar, spoke Maqdishi and Arabic, and ruled with a qadi and a council of viziers and amirs. Later the Muzaffar dynasty, linked to the Ajuran, ruled the city until the early 17th century.",
-      so: "Qarnigii 9aad, Carabtii degganayd Muqdisho waxay ahaayeen 39 reer. Si ay u difaacaan madax-bannaanida magaalada, dadkeedu waxay sameysteen xukunwadaag ka kooban afar jilib, oo loo yaqaanay \"Afarta Kursi ee Xamar\", kaas oo magaalada maamulayay qiyaastii 300 sano. Qarnigii 13aad, Fakhrudiin wuxuu 1271 dhisay masaajidka Xamar Weyne ee magiciisa sita, wiilkiisa Abuubakarna waxaa loo caleema saaray suldaan. Sanadkii 1331, socdaalaha Ibnu Batuuta wuxuu ku tilmaamay magaalo aad u weyn oo ay degan yihiin ganacsato xoog leh, laguna sameeyo maro caan ah oo loo dhoofiyo Masar. Suldaankeeda, Abuu Bakar ibnu Sheekh Cumar, wuxuu ku hadli jiray af Muqdishaawi iyo Carabi, wuxuuna ku maamuli jiray qaadi iyo gole wasiirro iyo amiirro ah. Markii dambe, boqortooyadii Muzaffar oo xiriir la lahayd Ajuuraan ayaa magaalada xukuntay ilaa horraantii qarnigii 17aad."
-    },
-    sources: ["Taariikhda Soomaaliya", "Ibn Battuta, Tuhfat al-Nuzzar (Rihla)", "The Shaping of Somali Society", "A Modern History of the Somali", "تاريخ الصومال (Jaamac Cumar Ciise)"]
   },
   {
     id: 8,

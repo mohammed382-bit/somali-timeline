@@ -879,22 +879,654 @@ const media = {
       }
     ]
   },
-  6: {
-    video: "",
-    pictures: [
-      {"file": "media/ep06/sheikh-isaaq-tomb-maydh.jpg", "type": "photo", "caption": {"en": "The tomb of Sheikh Isaaq at Maydh", "so": "Qabriga Sheekh Isxaaq ee Maydh"}, "credit": {"en": "A.Basid ismail · CC BY-SA 1.0 · Wikimedia Commons", "so": "A.Basid ismail · CC BY-SA 1.0 · Wikimedia Commons"}, "link": "https://commons.wikimedia.org/wiki/File:Sheikhisaaqmaydh.jpg"}
-    ]
-  },
-
   7: {
     video: "",
     pictures: [
-      {"file": "media/ep07/fakhr-ad-din-mosque-1882.jpg", "type": "photo", "caption": {"en": "The Fakhr ad-Din Mosque in Mogadishu, 1882", "so": "Masjidka Fakhrudiin ee Muqdisho, 1882"}, "credit": {"en": "Unknown author · Public domain · Wikimedia Commons", "so": "Unknown author · Hanti guud (public domain) · Wikimedia Commons"}, "link": "https://commons.wikimedia.org/wiki/File:Fakr_Ud_Din_Mosque.jpg"},
-      {"file": "media/ep07/mogadishu-weaver-1882.jpg", "type": "photo", "caption": {"en": "A weaver in Mogadishu, 1882", "so": "Dhar-tole ku sugan Muqdisho, 1882"}, "credit": {"en": "Unknown author · Public domain · Wikimedia Commons", "so": "Unknown author · Hanti guud (public domain) · Wikimedia Commons"}, "link": "https://commons.wikimedia.org/wiki/File:Mogadishu_weaver_1882.jpg"},
-      {"file": "media/ep07/mogadishu-1936.jpg", "type": "photo", "caption": {"en": "Central Mogadishu in 1936; the minaret of the Arba'a Rukun mosque is on the right", "so": "Bartamaha Muqdisho 1936; munaaradda masjidka Arbaca Rukun waxay ku taal dhanka midig"}, "credit": {"en": "Unknown author · Public domain · Wikimedia Commons", "so": "Unknown author · Hanti guud (public domain) · Wikimedia Commons"}, "link": "https://commons.wikimedia.org/wiki/File:Mogadishu1936.jpg"}
+      {"file": "media/ep07/sheikh-isaaq-tomb-maydh.jpg", "type": "photo", "caption": {"en": "The tomb of Sheikh Isaaq at Maydh", "so": "Qabriga Sheekh Isxaaq ee Maydh"}, "credit": {"en": "A.Basid ismail · CC BY-SA 1.0 · Wikimedia Commons", "so": "A.Basid ismail · CC BY-SA 1.0 · Wikimedia Commons"}, "link": "https://commons.wikimedia.org/wiki/File:Sheikhisaaqmaydh.jpg"}
     ]
   },
 
+  6: {
+    video: "https://www.youtube.com/watch?v=Cd5U1nT5amE",
+    pictures: [
+      {
+        file: "media/ep06/muqdisho-dekedda-1925.jpg",
+        type: "photo",
+        caption: {
+          en: "The harbour of Mogadishu in 1925",
+          so: "Dekedda Muqdisho 1925"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Somali%C3%AB,_1925_(destijds_Italiaans_Somaliland)_zicht_op_de_haven_van_hoofdstad_Mogadishu,_SFA002024899.jpg"
+      },
+      {
+        file: "media/ep06/khariidadda-fra-mauro-c-1450-muqdisho.jpg",
+        type: "map",
+        caption: {
+          en: "Mogadishu and its surroundings on the Fra Mauro world map, about 1450",
+          so: "Muqdisho iyo hareeraheeda oo ku sawiran khariidadda dunida ee Fra Mauro, qiyaastii 1450"
+        },
+        credit: { en: "Fra Mauro · Wikimedia Commons (CC0)", so: "Fra Mauro · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Map_of_the_Sultanate_of_Mogadishu_and_nearby_perimeter,_detail_of_the_Fra_Mauro_map.png"
+      },
+      {
+        file: "media/ep06/tuhfat-al-nuzzaar-kitaabka-ibnu-battuuta.jpg",
+        type: "photo",
+        caption: {
+          en: "A copy of Tuhfat al-Nuzzar, Ibn Battuta's book of his travels",
+          so: "Nuqul ka mid ah Tuhfat al-Nuzzaar, kitaabkii Ibnu Batuuta ee socdaalkiisa"
+        },
+        credit: { en: "إيان · Wikimedia Commons (CC BY-SA 4.0)", so: "إيان · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:%D8%AA%D8%AD%D9%81%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%B1_%D9%81%D9%8A_%D8%BA%D8%B1%D8%A7%D8%A6%D8%A8_%D8%A7%D9%84%D8%A3%D9%85%D8%B5%D8%A7%D8%B1_%D9%88%D8%B9%D8%AC%D8%A7%D8%A6%D8%A8_%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D8%A7%D8%B1_(cropped).jpg"
+      },
+      {
+        file: "media/ep06/vasco-da-gama-sawir-gacmeed-c-1524.jpg",
+        type: "photo",
+        caption: {
+          en: "Vasco da Gama, whose fleet passed Mogadishu in 1499 (portrait by Gregório Lopes, about 1524)",
+          so: "Vasco da Gama, kolonyadiisu waxay Muqdisho soo martay 1499 (sawirkii Gregório Lopes, qiyaastii 1524)"
+        },
+        credit: { en: "Gregório Lopes · Wikimedia Commons (public domain)", so: "Gregório Lopes · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Greg%C3%B3rio_Lopes_-_Vasco_da_Gama_(ca_1524).jpg"
+      },
+      {
+        file: "media/ep06/kolonyadii-vasco-da-gama-1497.jpg",
+        type: "photo",
+        caption: {
+          en: "The fleet of Vasco da Gama, 1497 (Livro das Armadas)",
+          so: "Kolonyadii Vasco da Gama, 1497 (Livro das Armadas)"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Gama_armada_of_1497_(Livro_das_Armadas).jpg"
+      },
+      {
+        file: "media/ep06/muqdisho-qarnigii-19aad-sawir-1.jpg",
+        type: "photo",
+        caption: {
+          en: "Mogadishu in the 19th century",
+          so: "Muqdisho qarnigii 19aad"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Illustrations_of_Mogadishu_in_the_19th_century_01.jpg"
+      },
+      {
+        file: "media/ep06/muqdisho-qarnigii-19aad-sawir-2.jpg",
+        type: "photo",
+        caption: {
+          en: "Mogadishu in the 19th century: another view",
+          so: "Muqdisho qarnigii 19aad: muuqaal kale"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Illustrations_of_Mogadishu_in_the_19th_century_02.jpg"
+      },
+      {
+        file: "media/ep06/muqdisho-1856.jpg",
+        type: "photo",
+        caption: {
+          en: "Mogadishu in 1856",
+          so: "Muqdisho 1856"
+        },
+        credit: { en: "Abshir55 · Wikimedia Commons (CC BY-SA 4.0)", so: "Abshir55 · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu_in_1856.png"
+      },
+      {
+        file: "media/ep06/xamar-weyne-xaafadda-maanta.jpg",
+        type: "photo",
+        caption: {
+          en: "The Xamar Weyne quarter today, seen by satellite",
+          so: "Xaafadda Xamar Weyne maanta, sawir dayax-gacmeed"
+        },
+        credit: { en: "Capella Space · Wikimedia Commons (CC BY 4.0)", so: "Capella Space · Wikimedia Commons (CC BY 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu,_Hamar_Weyne_District,_Banaadir_(cropped).jpg"
+      },
+      {
+        file: "media/ep06/shangaani-khariidadda-degmada.jpg",
+        type: "map",
+        caption: {
+          en: "Map of the Shangaani district, one of the two quarters of old Xamar",
+          so: "Khariidadda degmada Shangaani, mid ka mid ah labadii xaafadood ee Xamar hore"
+        },
+        credit: { en: "SandMan25 · Wikimedia Commons (CC BY-SA 4.0)", so: "SandMan25 · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Shangani_District.png"
+      },
+      {
+        file: "media/ep06/suuqa-muqdisho-1882.jpg",
+        type: "photo",
+        caption: {
+          en: "The market of Mogadishu in 1882 (Révoil)",
+          so: "Suuqa Muqdisho 1882 (Révoil)"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu_marketplace_1882.jpg"
+      },
+      {
+        file: "media/ep06/mogadishu-weaver-1882.jpg",
+        type: "photo",
+        caption: {
+          en: "A weaver in Mogadishu, 1882",
+          so: "Dhar-tole ku sugan Muqdisho, 1882"
+        },
+        credit: { en: "Unknown author · Public domain · Wikimedia Commons", so: "Unknown author · Hanti guud (public domain) · Wikimedia Commons" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu_weaver_1882.jpg"
+      },
+      {
+        file: "media/ep06/qoraal-ximyari.jpg",
+        type: "photo",
+        caption: {
+          en: "A fragment of a Himyarite inscription in the Musnad script",
+          so: "Jajab qoraal Ximyari ah oo ku qoran farta Musnad"
+        },
+        credit: { en: "Mohammad hajeer · Wikimedia Commons (CC BY-SA 4.0)", so: "Mohammad hajeer · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Fragment_of_himyarite_inscription.jpg"
+      },
+      {
+        file: "media/ep06/khariidadda-cantino-1502-magadoxo.jpg",
+        type: "map",
+        caption: {
+          en: "The Cantino world map of 1502, which marks Magadoxo (Mogadishu)",
+          so: "Khariidadda dunida ee Cantino 1502, oo lagu calaamadeeyay Magadoxo (Muqdisho)"
+        },
+        credit: { en: "anonymous Portuguese (1502) · Wikimedia Commons (public domain)", so: "anonymous Portuguese (1502) · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg"
+      },
+      {
+        file: "media/ep06/magadoxa-khariidad-burtuqiis.jpg",
+        type: "map",
+        caption: {
+          en: "Magadoxa on a map by William Hacke (1690)",
+          so: "Magadoxa oo ku taal khariidad uu sameeyay William Hacke (1690)"
+        },
+        credit: { en: "William Hacke · Wikimedia Commons (CC BY-SA 4.0)", so: "William Hacke · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Magadoxa.jpg"
+      },
+      {
+        file: "media/ep06/khariidadda-banaadir-1909.jpg",
+        type: "map",
+        caption: {
+          en: "An Italian map of Benadir, 1909",
+          so: "Khariidad Talyaani ah oo Banaadir ah, 1909"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Carta_magnetica_del_Benadir_-_per_l%27epoca_1909.0_-_Istituto_Geografico_de_Agostini_-_btv1b531481125.jpg"
+      },
+      {
+        file: "media/ep06/banaadir-gumeysiga-talyaaniga-1921.jpg",
+        type: "map",
+        caption: {
+          en: "The Italian colony of Benadir in 1921",
+          so: "Gumeysigii Talyaaniga ee Banaadir 1921"
+        },
+        credit: { en: "Abshir55 · Wikimedia Commons (CC BY-SA 4.0)", so: "Abshir55 · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Italian_Colony_of_Benadir_(1921).jpg"
+      },
+      {
+        file: "media/ep06/bandar-cabbaas.jpg",
+        type: "photo",
+        caption: {
+          en: "Bandar Abbas in Iran: bandar means a port town, and Benadir is its plural",
+          so: "Bandar Cabbaas ee Iiraan: bandar waa magaalo deked leh, Banaadirna waa wadarteeda"
+        },
+        credit: { en: "Ivan Mlinaric · Wikimedia Commons (CC BY 2.0)", so: "Ivan Mlinaric · Wikimedia Commons (CC BY 2.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Bandar_Abbas_2.jpg"
+      },
+      {
+        file: "media/ep06/marco-polo-iyo-muqdisho-isku-dhexyaaca.jpg",
+        type: "map",
+        caption: {
+          en: "Marco Polo's account of Mogadishu mixed it up with Madagascar: an example of the confusion between East African towns",
+          so: "Warbixinta Marco Polo ee Muqdisho waxay ku dhex yaacday Madagascar: tusaale isku-dhexyaaca magaalooyinka Bariga Afrika"
+        },
+        credit: { en: "Marco Polo · Wikimedia Commons (CC0)", so: "Marco Polo · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Marco_Polo_Mogadishu.png"
+      },
+      {
+        file: "media/ep06/kilwa-1572.jpg",
+        type: "photo",
+        caption: {
+          en: "Kilwa in 1572 (Braun and Hogenberg): the same migration stories are told of Kilwa",
+          so: "Kilwa 1572 (Braun iyo Hogenberg): sheekooyinka muhaajiriinta oo kale ayaa laga sheegaa Kilwa"
+        },
+        credit: { en: "Georg Braun and Franz Hogenberg · Wikimedia Commons (public domain)", so: "Georg Braun and Franz Hogenberg · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:City_of_Kilwa,_1572.jpg"
+      },
+      {
+        file: "media/ep06/kilwa-kisiwani-masjidka-weyn.jpg",
+        type: "photo",
+        caption: {
+          en: "The Great Mosque of Kilwa Kisiwani, Tanzania (11th–18th centuries)",
+          so: "Masjidka Weyn ee Kilwa Kisiwani, Tansaaniya (qarniyadii 11aad–18aad)"
+        },
+        credit: { en: "Richard Mortel from Riyadh, Saudi Arabia · Wikimedia Commons (CC BY 2.0)", so: "Richard Mortel from Riyadh, Saudi Arabia · Wikimedia Commons (CC BY 2.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kilwa_Kisiwani,_11th_-_18th_cents_(18)_(28991165761).jpg"
+      },
+      {
+        file: "media/ep06/lamu-magaalada-qadiimka-ah.jpg",
+        type: "photo",
+        caption: {
+          en: "A street in the old town of Lamu, Kenya",
+          so: "Waddo ka mid ah magaalada qadiimka ah ee Lamu, Kenya"
+        },
+        credit: { en: "Mzein04 · Wikimedia Commons (CC BY-SA 4.0)", so: "Mzein04 · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Lamu_old_town_street.jpg"
+      },
+      {
+        file: "media/ep06/gede-masjidka-weyn.jpg",
+        type: "photo",
+        caption: {
+          en: "The Great Mosque of Gede, Kenya",
+          so: "Masjidka Weyn ee Gede, Kenya"
+        },
+        credit: { en: "Mgiganteus · Wikimedia Commons (CC BY-SA 3.0)", so: "Mgiganteus · Wikimedia Commons (CC BY-SA 3.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gede.jpg"
+      },
+      {
+        file: "media/ep06/periplus-khariidadda-ortelius-1597.jpg",
+        type: "map",
+        caption: {
+          en: "The Periplus of the Erythraean Sea as mapped by Abraham Ortelius (1597)",
+          so: "Periplus-ka Badda Erythraea sida uu u khariidadeeyay Abraham Ortelius (1597)"
+        },
+        credit: { en: "Ortelius, Abraham (1527-1598). Cartographe · Wikimedia Commons (public domain)", so: "Ortelius, Abraham (1527-1598). Cartographe · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Erythraei_sive_Rubri_Maris_periplus_olim_ab_Arriano_descriptus_-_nunc_vero_ab_Abrah._Ortelio_ex_eodem_delineatus_-_btv1b5964116r.jpg"
+      },
+      {
+        file: "media/ep06/periplus-khariidadda-adduunka.jpg",
+        type: "map",
+        caption: {
+          en: "The world of the Periplus, with Serapion on the Somali coast",
+          so: "Adduunka Periplus, iyo Serapion oo ku taal xeebta Soomaaliyeed"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Periplus_World_Map.jpg"
+      },
+      {
+        file: "media/ep06/dhagax-qabri-carabi-ah-muqdisho.jpg",
+        type: "photo",
+        caption: {
+          en: "A gravestone with an Arabic inscription from Mogadishu (Musée du quai Branly)",
+          so: "Dhagax qabri oo Carabi ku qoran oo Muqdisho laga keenay (Musée du quai Branly)"
+        },
+        credit: { en: "Marie-Lan Nguyen · Wikimedia Commons (public domain)", so: "Marie-Lan Nguyen · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Stele_with_Arabic_inscription_Branly_71.1886.89.2.jpg"
+      },
+      {
+        file: "media/ep06/weel-naysaabuur-qarnigii-10aad.jpg",
+        type: "photo",
+        caption: {
+          en: "A 10th-century bowl from Nishapur: the oldest dated grave in Mogadishu belongs to a man of Nishapur",
+          so: "Weel qarnigii 10aad ah oo Naysaabuur laga sameeyay: qabriga ugu da'da weyn ee Muqdisho wuxuu leeyahay nin reer Naysaabuur ah"
+        },
+        credit: { en: "Vassil · Wikimedia Commons (CC0)", so: "Vassil · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:British_Museum_The_Islamic_world_Bowl_Nishapur_21022019_7538.jpg"
+      },
+      {
+        file: "media/ep06/khuraasaan-khariidad-qarnigii-10aad.jpg",
+        type: "map",
+        caption: {
+          en: "Khurasan in the 10th century, home of Nishapur",
+          so: "Khuraasaan qarnigii 10aad, dhulka ay Naysaabuur ku taal"
+        },
+        credit: { en: "Istakhri · Wikimedia Commons (public domain)", so: "Istakhri · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Map_of_Khorasan_in_tenth-century.png"
+      },
+      {
+        file: "media/ep06/doon-carbeed-qarnigii-13aad.jpg",
+        type: "photo",
+        caption: {
+          en: "An Arab ship of the Indian Ocean, from a 13th-century manuscript of the Maqamat of al-Hariri",
+          so: "Doon Carbeed oo Badweynta Hindiya ah, qoraal-gacmeed qarnigii 13aad ah oo ka mid ah Maqaamaat al-Xariiri"
+        },
+        credit: { en: "Yaḥyā ibn Maḥmūd al-Wāsiṭī (painter), Abū Muhammad al-Qāsim ibn Alī ibn Muhammad ibn Uthmān al-Harīrī (book author) · Wikimedia Commons (public domain)", so: "Yaḥyā ibn Maḥmūd al-Wāsiṭī (painter), Abū Muhammad al-Qāsim ibn Alī ibn Muhammad ibn Uthmān al-Harīrī (book author) · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Arab_ship_or_Indian_ocean_ship_from_13th_century_Maqamat_al-Hariri,_reproduced_in_1883_French_edition_of_Ajayib_al-Hind.jpg"
+      },
+      {
+        file: "media/ep06/khilaafada-umawiyiinta-c-740-khariidad.jpg",
+        type: "map",
+        caption: {
+          en: "The Umayyad caliphate around 740, the year of Zayd ibn 'Ali's uprising in Kufa",
+          so: "Khilaafada Umawiyiinta qiyaastii 740, sannadkii kacdoonkii Zayd bin Cali ee Kuufa"
+        },
+        credit: { en: "Constantine Plakidas · Wikimedia Commons (CC BY-SA 4.0)", so: "Constantine Plakidas · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Caliphate_740-en.svg"
+      },
+      {
+        file: "media/ep06/masjidka-kuufa-1915.jpg",
+        type: "photo",
+        caption: {
+          en: "The mosque of Kufa in 1915, the city where the Zaydi uprising began",
+          so: "Masjidka Kuufa 1915, magaaladii uu ka bilaabmay kacdoonkii Saydiyiinta"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Kufa_Mosque,_1915.jpg"
+      },
+      {
+        file: "media/ep06/al-axsaa-qasr-ibraahiim.jpg",
+        type: "photo",
+        caption: {
+          en: "Qasr Ibrahim in al-Hofuf, al-Ahsa, home of the seven brothers of the migration story",
+          so: "Qasr Ibraahiim ee al-Hufuuf, al-Axsaa, dhulkii toddobada walaalaha ee sheekada hijrada"
+        },
+        credit: { en: "Richard Mortel · Wikimedia Commons (CC BY 2.0)", so: "Richard Mortel · Wikimedia Commons (CC BY 2.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Qasr_Ibrahim,_al-Hofuf.jpg"
+      },
+      {
+        file: "media/ep06/shiiraaz-masjidka-caatiq.jpg",
+        type: "photo",
+        caption: {
+          en: "The Atiq Friday mosque of Shiraz, Iran, home of the Shirazi migrants",
+          so: "Masjid Jaamaca Caatiq ee Shiiraaz, Iiraan, dhulkii muhaajiriintii Shiiraaziyiinta"
+        },
+        credit: { en: "Valdemar Bednarz · Wikimedia Commons (CC BY-SA 4.0)", so: "Valdemar Bednarz · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Atiq_Jameh_Mosque_of_Shiraz,_Iran_1999_VB_02.jpg"
+      },
+      {
+        file: "media/ep06/cummaan-qalcadda-suxaar-1940.jpg",
+        type: "photo",
+        caption: {
+          en: "Sohar fort in Oman (1940): Omanis led by the Julanda family fled to the Zanj coast around 695",
+          so: "Qalcadda Suxaar ee Cumaan (1940): Cummaaniyiin uu hoggaaminayay qoyska Julandi ayaa qiyaastii 695 u qaxay xeebta Zanji"
+        },
+        credit: { en: "India Office · Wikimedia Commons (CC0)", so: "India Office · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Sohar_Fort_in_1940.jpg"
+      },
+      {
+        file: "media/ep06/al-qazwiini-cajaa-ib-al-makhluuqaat.jpg",
+        type: "photo",
+        caption: {
+          en: "A page of 'Aja'ib al-Makhluqat by Zakariya al-Qazwini, who described Mogadishu's government in the 13th century",
+          so: "Bog ka mid ah Cajaa'ib al-Makhluuqaat ee Zakariyaa al-Qazwiini, kii qarnigii 13aad ka warramay maamulka Muqdisho"
+        },
+        credit: { en: "Zakariya al-Qazwini · Wikimedia Commons (public domain)", so: "Zakariya al-Qazwini · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Aja%27ib_al-Makhluqat_by_Zakariya_al-Qazwini.png"
+      },
+      {
+        file: "media/ep06/khilaafada-cabbaasiyiinta-850-khariidad-carabi.jpg",
+        type: "map",
+        caption: {
+          en: "The Abbasid caliphate around 850 (map in Arabic)",
+          so: "Khilaafada Cabbaasiyiinta qiyaastii 850 (khariidad Carabi ah)"
+        },
+        credit: { en: "Bassem Fleifel · Wikimedia Commons (public domain)", so: "Bassem Fleifel · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Abbasid_Caliphate_850AD-ar.png"
+      },
+      {
+        file: "media/ep06/saliibiyiinta-qabsashadii-qudus-1099.jpg",
+        type: "photo",
+        caption: {
+          en: "The Crusaders take Jerusalem, 1099 (14th-century painting)",
+          so: "Saliibiyiintii oo qabsaday Qudus, 1099 (sawir qarnigii 14aad)"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Siege_of_Jerusalem_1099.jpg"
+      },
+      {
+        file: "media/ep06/jinkiz-khaan-sawir-gacmeed-yuan.jpg",
+        type: "photo",
+        caption: {
+          en: "Genghis Khan, from a Yuan-dynasty album of emperors",
+          so: "Jinkiz Khaan, sawir ka mid ah albamka boqorradii Yuan"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait_(cropped).jpg"
+      },
+      {
+        file: "media/ep06/boqortooyadii-mangooliya-1241-1260-khariidad.jpg",
+        type: "map",
+        caption: {
+          en: "The Mongol empire at its greatest extent, 1241–1260",
+          so: "Boqortooyadii Mangooliya markii ay ugu ballaarnayd, 1241–1260"
+        },
+        credit: { en: "Atlasabierto · Wikimedia Commons (CC BY 4.0)", so: "Atlasabierto · Wikimedia Commons (CC BY 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Atlas_Abierto_-_El_Imperio_mongol_-_1241%E2%80%931260_-_M%C3%B6ngke_y_Hulagu_la_mayor_extensi%C3%B3n.png"
+      },
+      {
+        file: "media/ep06/bukhaara-minaaradda-kalyan.jpg",
+        type: "photo",
+        caption: {
+          en: "The Kalyan minaret in Bukhara, one of the cities struck by the Mongols in 1219–1221",
+          so: "Minaaradda Kalyan ee Bukhaara, mid ka mid ah magaalooyinkii Tataarku weeraray 1219–1221"
+        },
+        credit: { en: "Bgag · Wikimedia Commons (CC0)", so: "Bgag · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Kalan_Minaret_01.jpg"
+      },
+      {
+        file: "media/ep06/hoolaakoo-jaamic-al-tawaariikh.jpg",
+        type: "photo",
+        caption: {
+          en: "Hulagu Khan, who took Baghdad in 1258 (Jami' al-Tawarikh)",
+          so: "Hoolaakoo, kii qabsaday Baqdaad 1258 (Jaamic al-Tawaariikh)"
+        },
+        credit: { en: "Rashid-al-Din Hamadani · Wikimedia Commons (public domain)", so: "Rashid-al-Din Hamadani · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Hulagu_Khan.jpg"
+      },
+      {
+        file: "media/ep06/qabsashadii-baqdaad-1258.jpg",
+        type: "photo",
+        caption: {
+          en: "The Mongol siege of Baghdad, 1258 (15th-century painting)",
+          so: "Hareeraynta Tataarka ee Baqdaad, 1258 (sawir qarnigii 15aad)"
+        },
+        credit: { en: "Sayf al-vâhidî et al. · Wikimedia Commons (public domain)", so: "Sayf al-vâhidî et al. · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Bagdad1258.jpg"
+      },
+      {
+        file: "media/ep06/cayn-jaaluut-1260-khariidad-carabi.jpg",
+        type: "map",
+        caption: {
+          en: "The campaign of 'Ayn Jalut, 1260, where the Mamluks of Egypt stopped the Mongols (map in Arabic)",
+          so: "Duullaankii Cayn Jaaluut, 1260, halkii Mamaaliiktii Masar ay ku joojiyeen Tataarka (khariidad Carabi ah)"
+        },
+        credit: { en: "MapMaster; derivative by Ramsis II · Wikimedia Commons (CC BY 3.0)", so: "MapMaster; derivative by Ramsis II · Wikimedia Commons (CC BY 3.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Campaign_Ain_Galut-ar.png"
+      },
+      {
+        file: "media/ep06/ghazan-oo-islaamay.jpg",
+        type: "photo",
+        caption: {
+          en: "The Mongol ruler Ghazan embraces Islam (Jami' al-Tawarikh, 14th century)",
+          so: "Boqorkii Tataarka Ghazan oo Islaamay (Jaamic al-Tawaariikh, qarnigii 14aad)"
+        },
+        credit: { en: "Rachid Ad-Din · Wikimedia Commons (public domain)", so: "Rachid Ad-Din · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:GhazanConversionToIslam.JPG"
+      },
+      {
+        file: "media/ep06/zafaar-al-baleed.jpg",
+        type: "photo",
+        caption: {
+          en: "Al-Baleed, the ruins of old Zafar in Oman, where the Banu Majid settled",
+          so: "Al-Baleed, burburka Zafaar hore ee Cumaan, halkii ay degeen Banuu Majiid"
+        },
+        credit: { en: "Juozas Šalna · Wikimedia Commons (CC BY 2.0)", so: "Juozas Šalna · Wikimedia Commons (CC BY 2.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Al_Baleed_Archaeological_Park.jpg"
+      },
+      {
+        file: "media/ep06/masjid-jaamac-xamar-weyne-minaaradda-636-h.jpg",
+        type: "photo",
+        caption: {
+          en: "The minaret of the Friday mosque (Jaamac) of Xamar Weyne, begun in Muharram 636 AH (1238 CE)",
+          so: "Minaaradda Masjid Jaamaca Xamar Weyne, oo la bilaabay Muxarram 636 H. (1238 M.)"
+        },
+        credit: { en: "From M. La Lomia, Antiche Moschee di Mogadiscio (1982) · Wikimedia Commons (CC BY-SA 4.0)", so: "From M. La Lomia, Antiche Moschee di Mogadiscio (1982) · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Jama%27a_Xamar_Weyne.jpg"
+      },
+      {
+        file: "media/ep06/masjid-jaamac-sawir-kale.jpg",
+        type: "photo",
+        caption: {
+          en: "The Friday mosque of Xamar Weyne: another view (photo by Enrico Cerulli)",
+          so: "Masjid Jaamaca Xamar Weyne: muuqaal kale (sawirkii Enrico Cerulli)"
+        },
+        credit: { en: "Enrico Cerulli · Wikimedia Commons (public domain)", so: "Enrico Cerulli · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Jama_Mosque_photo.jpg"
+      },
+      {
+        file: "media/ep06/masjidka-fakhruddiin-1882.jpg",
+        type: "photo",
+        caption: {
+          en: "The Fakhr al-Din mosque in Mogadishu, 1882",
+          so: "Masjidka Fakhruddiin ee Muqdisho, 1882"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Fakr_Ud_Din_Mosque.jpg"
+      },
+      {
+        file: "media/ep06/masjidka-fakhruddiin-qoraalka-mixraabka.jpg",
+        type: "photo",
+        caption: {
+          en: "The inscription of the marble mihrab of the Fakhr al-Din mosque (667 AH / 1269 CE)",
+          so: "Qoraalka mixraabka marmarka ah ee masjidka Fakhruddiin (667 H. / 1269 M.)"
+        },
+        credit: { en: "Taylor MEUNIER · Wikimedia Commons (CC BY-SA 4.0)", so: "Taylor MEUNIER · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Fakhr_Ad_Din_Mosque_Inscription.jpg"
+      },
+      {
+        file: "media/ep06/arbac-rukun-1936-minaaradda-casriga.jpg",
+        type: "photo",
+        caption: {
+          en: "Mogadishu in 1936, with the Arba'a Rukun mosque",
+          so: "Muqdisho 1936, iyo masjidka Arbac Rukun"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu1936.jpg"
+      },
+      {
+        file: "media/ep06/arbac-rukun-muqdisho-1960-meeyadii.jpg",
+        type: "photo",
+        caption: {
+          en: "Central Mogadishu in the 1960s, with the Arba'a Rukun mosque",
+          so: "Bartamaha Muqdisho 1960-meeyadii, iyo masjidka Arbac Rukun"
+        },
+        credit: { en: "Somaliweyn · Wikimedia Commons (CC BY-SA 3.0)", so: "Somaliweyn · Wikimedia Commons (CC BY-SA 3.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Mogadishu_city_centre_-_1960s.jpg"
+      },
+      {
+        file: "media/ep06/tanja-qasbada.jpg",
+        type: "photo",
+        caption: {
+          en: "The Kasbah of Tangier in Morocco, Ibn Battuta's birthplace",
+          so: "Qasbada Tanja ee Marooko, magaaladii uu ku dhashay Ibnu Batuuta"
+        },
+        credit: { en: "Diego Delso · Wikimedia Commons (CC BY-SA 4.0)", so: "Diego Delso · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Kasbah,_T%C3%A1nger,_Marruecos,_2015-12-11,_DD_26.JPG"
+      },
+      {
+        file: "media/ep06/boqortooyadii-marriiniyiinta-khariidad.jpg",
+        type: "map",
+        caption: {
+          en: "The Marinid kingdom of Morocco in the 14th century, whose sultan asked Ibn Battuta to record his travels",
+          so: "Boqortooyadii Marriiniyiinta ee Marooko qarnigii 14aad, suldaankeeduna wuxuu Ibnu Batuuta ka codsaday in uu qoro socdaalkiisa"
+        },
+        credit: { en: "Askelaadden · Wikimedia Commons (CC BY-SA 4.0)", so: "Askelaadden · Wikimedia Commons (CC BY-SA 4.0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Carte_Empire_M%C3%A9rinide_XIVe.jpg"
+      },
+      {
+        file: "media/ep06/muqdisho-qarnigii-19aad-masjid-iyo-xeeb.jpg",
+        type: "photo",
+        caption: {
+          en: "Mogadishu in the 19th century: mosque and shore",
+          so: "Muqdisho qarnigii 19aad: masjid iyo xeeb"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Somalia_o1800s.JPG"
+      },
+      {
+        file: "media/ep06/weel-celadon-shiinees-muqdisho.jpg",
+        type: "photo",
+        caption: {
+          en: "A Chinese celadon vase from Mogadishu, a sign of its trade with China (Musée du quai Branly)",
+          so: "Weel celadon Shiinees ah oo Muqdisho laga keenay, calaamad ganacsigii Shiinaha (Musée du quai Branly)"
+        },
+        credit: { en: "Marie-Lan Nguyen · Wikimedia Commons (public domain)", so: "Marie-Lan Nguyen · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Chinese_celadon_vase_Branly_71.1886.89.1.jpg"
+      },
+      {
+        file: "media/ep06/maraakiibtii-zheng-he.jpg",
+        type: "photo",
+        caption: {
+          en: "A model of one of Zheng He's treasure ships: Ming China exchanged envoys with Mogadishu",
+          so: "Model ka mid ah maraakiibtii Zheng He: Shiinihii Ming wuxuu ergooyin la kala diray Muqdisho"
+        },
+        credit: { en: "Gary Todd · Wikimedia Commons (CC0)", so: "Gary Todd · Wikimedia Commons (CC0)" },
+        link: "https://commons.wikimedia.org/wiki/File:Zheng_He_Treasure_Ship_(15832736462).jpg"
+      },
+      {
+        file: "media/ep06/geri-tirsiga-shiinaha-1414.jpg",
+        type: "photo",
+        caption: {
+          en: "The tribute giraffe brought to the Ming court in 1414, painted by Shen Du",
+          so: "Gerigii hadiyadda ahaa ee 1414 loo keenay boqortooyadii Ming, sawirkii Shen Du"
+        },
+        credit: { en: "Shen Du · Wikimedia Commons (public domain)", so: "Shen Du · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Tribute_Giraffe_with_Attendant.jpg"
+      },
+      {
+        file: "media/ep06/calanka-muzaffar-khariidad-burtuqiis-1576.jpg",
+        type: "photo",
+        caption: {
+          en: "The flag of the Muzaffar of Mogadishu, after a Portuguese map of 1576",
+          so: "Calanka reer Muzaffar ee Muqdisho, sida ku sawiran khariidad Burtuqiis ah oo 1576 ah"
+        },
+        credit: { en: "AnonMoos (SVG file) · Wikimedia Commons (public domain)", so: "AnonMoos (SVG file) · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Muzzaffar_(Mogadishu_area)_flag_according_to_1576_Portuguese_map.svg"
+      },
+      {
+        file: "media/ep06/kolonyadii-da-gama-1502.jpg",
+        type: "photo",
+        caption: {
+          en: "Vasco da Gama's squadron of 1502 (Livro das Armadas)",
+          so: "Kolonyadii da Gama ee 1502 (Livro das Armadas)"
+        },
+        credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Gama_squadron_of_1502_Armada_(Livro_das_Armadas).jpg"
+      },
+      {
+        file: "media/ep06/webiga-shabeelle-ajuuraan.jpg",
+        type: "photo",
+        caption: {
+          en: "Irrigation along the Shabelle river, seen from the International Space Station: the land of the Ajuran",
+          so: "Waraab ku teedsan webiga Shabeelle, oo laga sawiray Saldhigga Hawada Sare: dhulkii Ajuuraan"
+        },
+        credit: { en: "ISS Expedition 27 crew · Wikimedia Commons (public domain)", so: "ISS Expedition 27 crew · Wikimedia Commons (hanti guud)" },
+        link: "https://commons.wikimedia.org/wiki/File:Irrigation_along_the_Shebelle_River.JPG"
+      },
+      {
+        file: "media/ep06/banaadir-coast-map.jpg",
+        type: "map",
+        caption: {
+          en: "The Benadir coast: from bandar, a port town, to Benadir; Mogadishu, Merca and Brava, and Warsheikh, added later",
+          so: "Xeebta Banaadir: laga soo bilaabo bandar (magaalo deked leh) illaa Banaadir; Muqdisho, Marka iyo Baraawe, iyo Warsheekh oo markii danbe lagu daray"
+        },
+        credit: { en: "Madasha Miyir (map made for the series)", so: "Madasha Miyir (khariidad loo sameeyay taxanaha)" }
+      },
+      {
+        file: "media/ep06/migrant-waves-map.jpg",
+        type: "map",
+        caption: {
+          en: "The waves of migrants to the Benadir coast: the Julanda of Oman, the Zaydis of Kufa, the brothers of al-Ahsa and the Shirazis (routes are approximate)",
+          so: "Mawjadihii muhaajiriinta ee xeebta Banaadir: reer Julandi ee Cumaan, Saydiyiinta Kuufa, walaalaha reer Axsaa iyo Shiiraaziyiinta (wadooyinku waa qiyaas)"
+        },
+        credit: { en: "Madasha Miyir (map made for the series)", so: "Madasha Miyir (khariidad loo sameeyay taxanaha)" }
+      },
+      {
+        file: "media/ep06/ibn-battuta-journey-map.jpg",
+        type: "map",
+        caption: {
+          en: "Ibn Battuta's journey along the coast in 1331: Aden, Zeila, Mogadishu, Mombasa and Kilwa (route approximate)",
+          so: "Socdaalkii Ibnu Batuuta ee xeebta 1331: Cadan, Saylac, Muqdisho, Mombasa iyo Kilwa (waddadu waa qiyaas)"
+        },
+        credit: { en: "Madasha Miyir (map made for the series)", so: "Madasha Miyir (khariidad loo sameeyay taxanaha)" }
+      },
+      {
+        file: "media/ep06/mongol-storm-map.jpg",
+        type: "map",
+        caption: {
+          en: "The Mongol storm: from Mongolia (1206) to Baghdad (1258) and 'Ayn Jalut (1260), and the refugees who reached Benadir",
+          so: "Duufaantii Tataarka: laga soo bilaabo Mangooliya (1206) illaa Baqdaad (1258) iyo Cayn Jaaluut (1260), iyo qaxootigii gaaray Banaadir"
+        },
+        credit: { en: "Madasha Miyir (map made for the series)", so: "Madasha Miyir (khariidad loo sameeyay taxanaha)" }
+      }
+    ]
+  },
   9: {
     video: "",
     pictures: [
