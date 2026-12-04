@@ -1060,16 +1060,6 @@ const media = {
         link: "https://commons.wikimedia.org/wiki/File:Italian_Colony_of_Benadir_(1921).jpg"
       },
       {
-        file: "media/ep06/bandar-cabbaas.jpg",
-        type: "photo",
-        caption: {
-          en: "Bandar Abbas in Iran: bandar means a port town, and Benadir is its plural",
-          so: "Bandar Cabbaas ee Iiraan: bandar waa magaalo deked leh, Banaadirna waa wadarteeda"
-        },
-        credit: { en: "Ivan Mlinaric · Wikimedia Commons (CC BY 2.0)", so: "Ivan Mlinaric · Wikimedia Commons (CC BY 2.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Bandar_Abbas_2.jpg"
-      },
-      {
         file: "media/ep06/marco-polo-iyo-muqdisho-isku-dhexyaaca.jpg",
         type: "map",
         caption: {
@@ -1098,26 +1088,6 @@ const media = {
         },
         credit: { en: "Richard Mortel from Riyadh, Saudi Arabia · Wikimedia Commons (CC BY 2.0)", so: "Richard Mortel from Riyadh, Saudi Arabia · Wikimedia Commons (CC BY 2.0)" },
         link: "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kilwa_Kisiwani,_11th_-_18th_cents_(18)_(28991165761).jpg"
-      },
-      {
-        file: "media/ep06/lamu-magaalada-qadiimka-ah.jpg",
-        type: "photo",
-        caption: {
-          en: "A street in the old town of Lamu, Kenya",
-          so: "Waddo ka mid ah magaalada qadiimka ah ee Lamu, Kenya"
-        },
-        credit: { en: "Mzein04 · Wikimedia Commons (CC BY-SA 4.0)", so: "Mzein04 · Wikimedia Commons (CC BY-SA 4.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Lamu_old_town_street.jpg"
-      },
-      {
-        file: "media/ep06/gede-masjidka-weyn.jpg",
-        type: "photo",
-        caption: {
-          en: "The Great Mosque of Gede, Kenya",
-          so: "Masjidka Weyn ee Gede, Kenya"
-        },
-        credit: { en: "Mgiganteus · Wikimedia Commons (CC BY-SA 3.0)", so: "Mgiganteus · Wikimedia Commons (CC BY-SA 3.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gede.jpg"
       },
       {
         file: "media/ep06/periplus-khariidadda-ortelius-1597.jpg",
@@ -1198,36 +1168,6 @@ const media = {
         },
         credit: { en: "Unknown author · Wikimedia Commons (public domain)", so: "Sawir-qaade/qoraa aan la aqoon · Wikimedia Commons (hanti guud)" },
         link: "https://commons.wikimedia.org/wiki/File:Kufa_Mosque,_1915.jpg"
-      },
-      {
-        file: "media/ep06/al-axsaa-qasr-ibraahiim.jpg",
-        type: "photo",
-        caption: {
-          en: "Qasr Ibrahim in al-Hofuf, al-Ahsa, home of the seven brothers of the migration story",
-          so: "Qasr Ibraahiim ee al-Hufuuf, al-Axsaa, dhulkii toddobada walaalaha ee sheekada hijrada"
-        },
-        credit: { en: "Richard Mortel · Wikimedia Commons (CC BY 2.0)", so: "Richard Mortel · Wikimedia Commons (CC BY 2.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Qasr_Ibrahim,_al-Hofuf.jpg"
-      },
-      {
-        file: "media/ep06/shiiraaz-masjidka-caatiq.jpg",
-        type: "photo",
-        caption: {
-          en: "The Atiq Friday mosque of Shiraz, Iran, home of the Shirazi migrants",
-          so: "Masjid Jaamaca Caatiq ee Shiiraaz, Iiraan, dhulkii muhaajiriintii Shiiraaziyiinta"
-        },
-        credit: { en: "Valdemar Bednarz · Wikimedia Commons (CC BY-SA 4.0)", so: "Valdemar Bednarz · Wikimedia Commons (CC BY-SA 4.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Atiq_Jameh_Mosque_of_Shiraz,_Iran_1999_VB_02.jpg"
-      },
-      {
-        file: "media/ep06/cummaan-qalcadda-suxaar-1940.jpg",
-        type: "photo",
-        caption: {
-          en: "Sohar fort in Oman (1940): Omanis led by the Julanda family fled to the Zanj coast around 695",
-          so: "Qalcadda Suxaar ee Cumaan (1940): Cummaaniyiin uu hoggaaminayay qoyska Julandi ayaa qiyaastii 695 u qaxay xeebta Zanji"
-        },
-        credit: { en: "India Office · Wikimedia Commons (CC0)", so: "India Office · Wikimedia Commons (CC0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Sohar_Fort_in_1940.jpg"
       },
       {
         file: "media/ep06/al-qazwiini-cajaa-ib-al-makhluuqaat.jpg",
@@ -1330,16 +1270,6 @@ const media = {
         link: "https://commons.wikimedia.org/wiki/File:GhazanConversionToIslam.JPG"
       },
       {
-        file: "media/ep06/zafaar-al-baleed.jpg",
-        type: "photo",
-        caption: {
-          en: "Al-Baleed, the ruins of old Zafar in Oman, where the Banu Majid settled",
-          so: "Al-Baleed, burburka Zafaar hore ee Cumaan, halkii ay degeen Banuu Majiid"
-        },
-        credit: { en: "Juozas Šalna · Wikimedia Commons (CC BY 2.0)", so: "Juozas Šalna · Wikimedia Commons (CC BY 2.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Al_Baleed_Archaeological_Park.jpg"
-      },
-      {
         file: "media/ep06/masjid-jaamac-xamar-weyne-minaaradda-636-h.jpg",
         type: "photo",
         caption: {
@@ -1398,16 +1328,6 @@ const media = {
         },
         credit: { en: "Somaliweyn · Wikimedia Commons (CC BY-SA 3.0)", so: "Somaliweyn · Wikimedia Commons (CC BY-SA 3.0)" },
         link: "https://commons.wikimedia.org/wiki/File:Mogadishu_city_centre_-_1960s.jpg"
-      },
-      {
-        file: "media/ep06/tanja-qasbada.jpg",
-        type: "photo",
-        caption: {
-          en: "The Kasbah of Tangier in Morocco, Ibn Battuta's birthplace",
-          so: "Qasbada Tanja ee Marooko, magaaladii uu ku dhashay Ibnu Batuuta"
-        },
-        credit: { en: "Diego Delso · Wikimedia Commons (CC BY-SA 4.0)", so: "Diego Delso · Wikimedia Commons (CC BY-SA 4.0)" },
-        link: "https://commons.wikimedia.org/wiki/File:Kasbah,_T%C3%A1nger,_Marruecos,_2015-12-11,_DD_26.JPG"
       },
       {
         file: "media/ep06/boqortooyadii-marriiniyiinta-khariidad.jpg",
